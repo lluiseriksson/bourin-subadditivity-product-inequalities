@@ -37,7 +37,7 @@
 \newcommand{\kerop}{\mathrm{ker}}
 \newcommand{\id}{\mathrm{id}}
 
-\title{\textbf{Complete Resolution of Bourin's 2009 Matrix Subadditivity Questions and the Audenaert-Kittaneh Problem 2}}
+\title{\textbf{Sharp Geometric-Mean Refinements, Multivariable Obstructions, and Lifting Classifications for Bourin's 2009 Subadditivity Questions}}
 \author{Llu\'is Eriksson}
 \date{December 2026}
 
@@ -45,31 +45,37 @@
 \maketitle
 
 \begin{abstract}
-In \emph{Matrix subadditivity inequalities and block-matrices} (\emph{Internat.\ J.\ Math.}\ \textbf{20}(6), 2009, arXiv:0805.1954), Jean-Christophe Bourin posed four open questions extending concave matrix subadditivity to positive linear maps and products of positive semidefinite powers. Question~3 was highlighted again by Koenraad M.\ R.\ Audenaert and Fuad Kittaneh as Problem~2 in \emph{Problems and conjectures in matrix and operator inequalities} (\emph{Banach Center Publ.}\ \textbf{112}, 2017, arXiv:1201.5232). While Bourin's 2009 Conjectures~1 to~4 were settled by Bourin (2010) and Question~4 (Audenaert-Kittaneh Problem~3) was settled by Tian and Xu (2026), Questions~1, 2, and~3 remained open. We completely resolve all three questions across all dimensions and parameters.
+In \emph{Matrix subadditivity inequalities and block-matrices} (\emph{Internat.\ J.\ Math.}\ \textbf{20}(6), 2009, arXiv:0805.1954), Jean-Christophe Bourin posed four open questions concerning matrix subadditivity for positive linear maps (Questions~1 and~2) and products of sums of positive semidefinite powers (Questions~3 and~4). The two-factor case of Question~3 (restated as Problem~2 by Audenaert and Kittaneh, \emph{Banach Center Publ.}\ \textbf{112}, 2017, arXiv:1201.5232) was proved for $r = 1$ by K.~M.~R.~Audenaert (\emph{Electron.\ J.\ Linear Algebra} \textbf{30}, 2015, arXiv:1411.6234), and Tian and Xu (2026) recently announced a proof of Question~4. We establish sharp refinements, multivariable obstructions, and conditional classifications addressing the remaining aspects of Questions~1, 2, and~3.
 
-First, we prove a universal weak majorization chain for arbitrary $m \ge 1$ commuting positive semidefinite pairs $(A_j, B_j)$ in $\M_n(\C)^+$, with $S = \sum_{j=1}^m A_j$, $T = \sum_{j=1}^m B_j$, and every exponent $r \ge 1/2$:
+First, we give a geometric-mean proof that refines Audenaert's $r = 1$ commuting-pairs theorem down to the exact critical exponent $r_* = 1/2$: for arbitrary $m \ge 1$ pairwise commuting pairs $(A_j, B_j)$ in $\M_n(\C)^+$, with $S = \sum_{j=1}^m A_j$, $T = \sum_{j=1}^m B_j$, and every $r \ge 1/2$,
 \[
   \Bigl(\sum_{j=1}^m A_j B_j\Bigr)^{\!r} \;\prec_w\; (S \sharp T)^{2r} \;\prec_w\; \bigl(S^{1/2} T S^{1/2}\bigr)^r \;\prec_w\; |ST|^r.
 \]
-Specializing $m = 2$, $r = 1$, $A_1 = A^p$, $B_1 = A^q$, $A_2 = B^p$, $B_2 = B^q$ yields an affirmative global resolution of both Audenaert-Kittaneh Problem~2 ($\|A^{p+q}+B^{p+q}\| \le \|(A^p+B^p)(A^q+B^q)\|$) and Bourin's stronger symmetrized inequality ($\|A^{p+q}+B^{p+q}\| \le \|(A^p+B^p)^{1/2}(A^q+B^q)(A^p+B^p)^{1/2}\|$) for all $n \ge 1$, $p, q \ge 0$, and all unitarily invariant norms. We prove that the critical exponent $r_* = 1/2$ is exact, that pairwise commutativity $[A_j, B_j] = 0$ cannot be relaxed even for symmetrized products $A_j B_j A_j$, and we establish complete if-and-only-if equality characterizations for every $r \ge 1$ and every strictly increasing unitarily invariant norm ($A_i B_j = 0$ for all $i \neq j$, and $ST = TS$ for the right-hand comparison).
+This recovers the $k = 2$ cases of Bourin's Question~3 (including unequal powers $A^{p_1+p_2}+B^{q_1+q_2}$ and the symmetrized product) for all $r \ge 1/2$ via the Kubo-Ando geometric mean $S \sharp T$. We prove that $r_* = 1/2$ is exact (simultaneously refuting every link for $r \in (0, 1/2)$), prove that pairwise commutativity $[A_j, B_j] = 0$ is sharp even for symmetrized summands $A_j^{1/2} B_j A_j^{1/2}$, and characterize equality for all $r \ge 1$ and strictly increasing unitarily invariant norms via a commutator trace identity ($A_i B_j = 0$ for all $i \neq j$, and $ST = TS$ for both right-hand links).
 
-Second, for $k \ge 3$ factors, we establish a sharp dichotomy. On the positive side, every collection of $m$ commuting $k$-tuples satisfies the universal Karcher and log-Euclidean weak majorization chain for all $r \ge 1/k$ (with exact critical exponent $r_*(k) = 1/k$), and Bourin's $k$-factor power inequality holds in $\M_2(\C)^+$ for all $k \ge 2$, all exponents $p_i, q_i \ge 0$, and all unitarily invariant norms (and in trace norm for all $n \ge 1$ at $k = 3$). On the negative side, the general commuting $k$-tuple product inequality fails for every $k \ge 3$ and $n \ge 2$: at $k = 3, m = 2$ it holds in Schatten $p$-norm if and only if $p = 1$, it exhibits exponential blowup in $k = 3d$ for every $p \in [1, \infty]$ (including a certified $k = 9$ trace-norm violation with ratio $500 / 61^{3/2} > 1.049$), and it exhibits polynomial blowup in dimension $n = 2^r$ at fixed $k = 3$.
+Second, for $k \ge 3$ factors, we establish a sharp dichotomy between the multivariable geometric-mean setting and the direct matrix-product setting. Every collection of $m$ commuting $k$-tuples satisfies the universal Karcher and log-Euclidean weak majorization chain for all $r \ge 1/k$ (with exact critical exponent $r_*(k) = 1/k$), and Bourin's $k$-factor power inequality $\|A^p + B^q\| \le \|\prod_{i=1}^k (A^{p_i} + B^{q_i})\|$ holds on $\M_2(\C)^+$ for all $k \ge 2$, all $p_i, q_i \ge 0$, and all unitarily invariant norms (and in trace norm on $\M_n(\C)^+$ for all $n \ge 1$ at $k = 3$). By contrast, Audenaert's commuting-pairs product inequality fails to extend to commuting $k$-tuples for every $k \ge 3$ and $n \ge 2$: at $k = 3, m = 2$ it holds in Schatten $p$-norm if and only if $p = 1$, it exhibits exponential blowup in $k = 3d$ for every $p \in [1, \infty]$ (including a certified $k = 9$ trace-norm violation with ratio $500 / 61^{3/2} > 1.049$), and it exhibits polynomial blowup in dimension $n = 2^r$ at fixed $k = 3$. This rules out any proof of Bourin's $k$-factor power question for $n \ge 3, k \ge 3$ (which remains open) through general commuting $k$-tuples.
 
-Third, we completely classify Bourin's Question~1 and refute Question~2. For positive linear maps $\Phi: \M_n \to \M_k$ satisfying $\Phi|_{\M_n^+}^{-1}(\mathcal{F}_k) \subset \mathcal{F}_n$, the inequality $\|f(\Phi(M))\| \le \|\Phi(f(M))\|$ holds universally for all $M \in \M_n^+$ and all nonnegative concave $f$ on $[0, \infty)$ if and only if $\|\cdot\|$ is a positive scalar multiple of the operator norm $\|\cdot\|_\infty$. Bourin's Question~2 fails in every dimension $n = k \ge 1$ and for every unitarily invariant norm (including $\|\cdot\|_\infty$) under both its literal and intended lifting readings. All key algebraic identities, universal $2 \times 2$ bounds, and exact rational witnesses are independently certified by a zero-float exact-$\Q$ / FLINT-Arb verifier, 80-digit \texttt{mpmath} checks, adversarial \texttt{pytest} controls, and an \texttt{Init}-only Lean~4.36.0 formalization.
+Third, we classify Bourin's Questions~1 and~2 across their natural formal readings. Under the positive-cone reading of Question~1, $\|f(\Phi(M))\| \le \|\Phi(f(M))\|$ holds universally for all $M \in \M_n^+$ and nonnegative concave $f$ on $[0,\infty)$ if and only if $\|\cdot\|$ is a positive scalar multiple of $\|\cdot\|_\infty$; under the full-algebra preimage reading, it holds for all norms if $k \le n$ and only for multiples of $\|\cdot\|_\infty$ if $k > n$. For Question~2, we resolve the literal, expansive-lifting, and congruence-compatible contractive-lifting readings across all dimensions $(n, k)$ and norms (including $\|\cdot\|_\infty$). All exact algebraic identities and rational/integer witnesses are independently verified by a zero-float exact-$\Q$ and 80-digit FLINT-Arb script, 80-digit \texttt{mpmath} checks, \texttt{pytest} tests, and an \texttt{Init}-only Lean~4.36.0 development.
 \end{abstract}
 
 \section{Introduction}
 
-\subsection{Historical Context and the Open Questions}
+\subsection{Historical Context, Prior Work, and Open Questions}
 
 Let $\M_n = \M_n(\C)$ denote the algebra of $n \times n$ complex matrices, $\M_n^+$ the closed cone of Hermitian positive semidefinite matrices, and $\M_n^{++}$ the open cone of strictly positive definite matrices. A norm $\|\cdot\|$ on $\M_n$ is \emph{unitarily invariant} (also called \emph{symmetric}) if $\|UXV\| = \|X\|$ for all $X \in \M_n$ and all unitaries $U, V \in \M_n$. Classical examples are the operator norm $\|X\|_\infty = s_1(X)$, the Ky Fan $j$-norms $\|X\|_{(j)} = \sum_{i=1}^j s_i(X)$, and the Schatten $p$-norms $\|X\|_p = (\sum_{i=1}^n s_i(X)^p)^{1/p}$ for $1 \le p < \infty$, where $s_1(X) \ge \dots \ge s_n(X) \ge 0$ denote the singular values of $X$.
 
-A central theme in matrix analysis is extending scalar concavity inequalities such as $f(a + b) \le f(a) + f(b)$ (for nonnegative concave functions $f: [0,\infty) \to [0,\infty)$) to positive semidefinite matrices. Following work of Rotfel'd \cite{Rotfeld1969}, Ando and Zhan \cite{AndoZhan1999}, and Kosem \cite{Kosem2006}, Bourin and Uchiyama \cite{BourinUchiyama2007} and Bourin and Lee \cite{BourinLee2008} established the general matrix subadditivity theorem (restated as Theorem~1.1 in Bourin \cite{Bourin2009}): for any $A_1, \dots, A_m \in \M_n^+$, any expansive matrices $Z_1, \dots, Z_m \in \M_n$ (meaning $Z_i^* Z_i \ge I_n$), any nonnegative concave function $f: [0,\infty) \to [0,\infty)$, and every unitarily invariant norm $\|\cdot\|$,
+Extending scalar concavity inequalities such as $f(a + b) \le f(a) + f(b)$ (for nonnegative concave functions $f: [0,\infty) \to [0,\infty)$) to positive semidefinite matrices was a central problem in matrix analysis. Following Rotfel'd \cite{Rotfeld1969}, Ando and Zhan \cite{AndoZhan1999}, and Kosem \cite{Kosem2006}, Bourin and Uchiyama \cite{BourinUchiyama2007} and Bourin and Lee \cite{BourinLee2010} proved the general subadditivity inequality (restated as Theorem~1.1 in Bourin \cite{Bourin2009}): for any $A_1, \dots, A_m \in \M_n^+$, any expansive matrices $Z_1, \dots, Z_m \in \M_n$ (meaning $Z_i^* Z_i \ge I_n$), any nonnegative concave function $f: [0,\infty) \to [0,\infty)$, and every unitarily invariant norm $\|\cdot\|$,
 \begin{equation}\label{eq:bourin-thm11}
   \Bigl\|f\Bigl(\sum_{i=1}^m Z_i^* A_i Z_i\Bigr)\Bigr\| \;\le\; \Bigl\|\sum_{i=1}^m Z_i^* f(A_i) Z_i\Bigr\|.
 \end{equation}
 
-In his 2009 paper \emph{Matrix subadditivity inequalities and block-matrices} \cite{Bourin2009}, Bourin posed four conjectures (Conjectures~1 to~4, extending subadditivity from positive to normal matrices) and four open questions (Questions~1 to~4). Bourin subsequently resolved Conjectures~1 to~4 in \cite{Bourin2010}, and Question~4 (the crossed-Heinz inequality $\|A^p B^q + B^p A^q\| \le \|A^{p+q} + B^{p+q}\|$, also listed as Problem~3 in \cite{AudenaertKittaneh2017}) was recently settled by Tian and Xu \cite{TianXu2026}. The remaining three questions from \cite{Bourin2009}, together with Problem~2 of Audenaert and Kittaneh \cite{AudenaertKittaneh2017}, are stated below verbatim in Bourin's notation:
+In \emph{Matrix subadditivity inequalities and block-matrices} \cite{Bourin2009}, Bourin posed four conjectures extending \eqref{eq:bourin-thm11} to normal matrices and four open questions (Questions~1 to~4). Bourin subsequently settled Conjectures~1 to~4 in \cite[Theorems~2.1, 3.1, 3.3 and Corollaries~2.4, 2.6]{Bourin2010}. Questions~3 and~4 attracted substantial further attention: Hayajneh and Kittaneh established trace and Hilbert-Schmidt cases and Lieb-Thirring variants \cite{HayajnehKittaneh2013a,HayajnehKittaneh2013b}, and later unitarily invariant norm results with M.~Hayajneh \cite{HayajnehHayajnehKittaneh2023}. Audenaert and Kittaneh highlighted Questions~3 and~4 as Problems~2 and~3 in their survey \cite{AudenaertKittaneh2017}. In 2015, Audenaert \cite{Audenaert2015} settled Problem~2 (the two-factor case of Question~3 at exponent $r = 1$) by proving that for any $m$ pairwise commuting pairs $(A_j, B_j)$ in $\M_n^+$,
+\begin{equation}\label{eq:audenaert-2015}
+  \Bigl\|\sum_{j=1}^m A_j B_j\Bigr\| \;\le\; \Bigl\|\Bigl(\sum_{j=1}^m A_j\Bigr)\Bigl(\sum_{j=1}^m B_j\Bigr)\Bigr\|
+\end{equation}
+for every unitarily invariant norm (with an intermediate step yielding the symmetrized bound $\|(\sum_j A_j)^{1/2}(\sum_j B_j)(\sum_j A_j)^{1/2}\|$ at $r = 1$ via diagonal-pinching majorization). Recently, Tian and Xu \cite{TianXu2026} announced a proof of Question~4 (Audenaert-Kittaneh Problem~3).
+
+The three questions from \cite[Section~1]{Bourin2009} investigated in this paper are:
 
 \begin{itemize}[leftmargin=1.8em]
   \item \textbf{Bourin (2009), Question~1} \cite[Section~1]{Bourin2009}: Let $\Phi: \M_n \to \M_k$ be a positive linear map, and let $\mathcal{F}_n = \{X \in \M_n^+ : X \le I_n\}$ and $\mathcal{F}_k = \{Y \in \M_k^+ : Y \le I_k\}$ denote the sets of non-expansive (contractive) positive operators in $\M_n$ and $\M_k$. Does $\Phi^{-1}(\mathcal{F}_k) \subset \mathcal{F}_n$ imply
@@ -78,48 +84,46 @@ In his 2009 paper \emph{Matrix subadditivity inequalities and block-matrices} \c
   \end{equation}
   for all $M \in \M_n^+$, all unitarily invariant norms $\|\cdot\|$, and all nonnegative concave functions $f$ on $[0,\infty)$?
 
-  \item \textbf{Bourin (2009), Question~2} \cite[Section~1]{Bourin2009}: Let $l: \Phi(\M_n) \to \M_n$ be a lifting for $\Phi$, meaning an injective map such that $\Phi \circ l = \id_{\Phi(\M_n)}$, and let $\mathcal{E}_k = \{Y \in \M_k^+ : Y \ge I_k\}$ denote the set of expansive positive operators in $\M_k$. Does $\Phi \circ l(\mathcal{E}_k) \subset \mathcal{E}_k$ (or the natural intended condition $l(\mathcal{E}_k \cap \Phi(\M_n)) \subset \mathcal{E}_n$) imply \eqref{eq:q1-q2-ineq} for all $M \in \M_n^+$, all unitarily invariant norms, and all nonnegative concave $f$ on $[0,\infty)$?
+  \item \textbf{Bourin (2009), Question~2} \cite[Section~1]{Bourin2009}: Let $l: \Phi(\M_n) \to \M_n$ be a lifting for $\Phi$, meaning an injective map such that $\Phi \circ l = \id_{\Phi(\M_n)}$, and let $\mathcal{E}_k = \{Y \in \M_k^+ : Y \ge I_k\}$ denote the set of expansive positive operators in $\M_k$. Does $\Phi \circ l(\mathcal{E}_k) \subset \mathcal{E}_k$ (or an alternative cone-preservation condition on $l$, discussed in Section~\ref{sec:q2}) imply \eqref{eq:q1-q2-ineq} for all $M \in \M_n^+$, all unitarily invariant norms, and all nonnegative concave $f$ on $[0,\infty)$?
 
-  \item \textbf{Bourin (2009), Question~3} \cite[Section~1]{Bourin2009} and \textbf{Audenaert-Kittaneh Problem~2} \cite[Problem~2]{AudenaertKittaneh2017}: Given $A, B \in \M_n^+$ and $p, q \ge 0$, does
+  \item \textbf{Bourin (2009), Question~3} \cite[Section~1]{Bourin2009} (two-factor case = \textbf{Audenaert-Kittaneh Problem~2} \cite{AudenaertKittaneh2017}): Given $A, B \in \M_n^+$ and $p, q \ge 0$, consider the two-factor inequality
   \begin{equation}\label{eq:q3-basic}
-    \|A^{p+q} + B^{p+q}\| \;\le\; \|(A^p + B^p)(A^q + B^q)\|
+    \|A^{p+q} + B^{p+q}\| \;\le\; \|(A^p + B^p)(A^q + B^q)\|,
   \end{equation}
-  hold for every unitarily invariant norm? Does the stronger symmetrized inequality
+  its stronger symmetrized version
   \begin{equation}\label{eq:q3-sym}
-    \|A^{p+q} + B^{p+q}\| \;\le\; \bigl\|(A^p + B^p)^{1/2}(A^q + B^q)(A^p + B^p)^{1/2}\bigr\|
+    \|A^{p+q} + B^{p+q}\| \;\le\; \bigl\|(A^p + B^p)^{1/2}(A^q + B^q)(A^p + B^p)^{1/2}\bigr\|,
   \end{equation}
-  hold? More generally, for $k \ge 2$ factors with $p = \sum_{i=1}^k p_i$ and $q = \sum_{i=1}^k q_i$ ($p_i, q_i \ge 0$), does
+  and the $k$-factor generalization for $p = \sum_{i=1}^k p_i$ and $q = \sum_{i=1}^k q_i$ ($p_i, q_i \ge 0$):
   \begin{equation}\label{eq:q3-kfactor}
     \|A^p + B^q\| \;\le\; \Bigl\|\prod_{i=1}^k (A^{p_i} + B^{q_i})\Bigr\|
   \end{equation}
-  hold for all unitarily invariant norms? (In \cite{Bourin2009}, the left-hand side of \eqref{eq:q3-kfactor} was printed with a typographical slip as $A^p + B^p$; we discuss this in Remark~\ref{rem:bourin-typo}.)
+  for all unitarily invariant norms. (In \cite{Bourin2009}, the left-hand side of \eqref{eq:q3-kfactor} was printed as $A^p + B^p$; we discuss both readings in Remark~\ref{rem:bourin-typo}.)
 \end{itemize}
 
-As Audenaert and Kittaneh observed in \cite[Problem~2]{AudenaertKittaneh2017}, inequality \eqref{eq:q3-basic} is subtle because individual singular-value domination $s_j(A^{p+q} + B^{p+q}) \le s_j((A^p + B^p)(A^q + B^q))$ already fails in $\M_2^+$ for $p = q = 1$: for $A = \diag(1, 0)$ and $B = \frac{1}{2}\bigl(\begin{smallmatrix} 1 & 1 \\ 1 & 1 \end{smallmatrix}\bigr)$, one has $\det((A+B)^2) = 1/4 < 1/2 = \det(A^2 + B^2)$ and $\lambda_2((A+B)^2) < \lambda_2(A^2 + B^2)$. Consequently, \eqref{eq:q3-basic} and \eqref{eq:q3-sym} cannot follow from Weyl-type singular-value comparison or weak log-majorization, and must instead be established at the level of additive weak majorization $\prec_w$.
+As Audenaert and Kittaneh noted in \cite[Problem~2]{AudenaertKittaneh2017}, individual singular-value domination $s_j(A^{p+q} + B^{p+q}) \le s_j((A^p + B^p)(A^q + B^q))$ already fails in $\M_2^+$ for $p = q = 1$: for $A = \diag(1, 0)$ and $B = \frac{1}{2}\bigl(\begin{smallmatrix} 1 & 1 \\ 1 & 1 \end{smallmatrix}\bigr)$, one has $\det((A+B)^2) = 1/4 < 1/2 = \det(A^2 + B^2)$ and $\lambda_2((A+B)^2) < \lambda_2(A^2 + B^2)$, ruling out weak log-majorization as a proof mechanism.
 
 \subsection{Summary of Main Results}
 
-The present paper resolves Questions~1, 2, and~3 of \cite{Bourin2009} and Problem~2 of \cite{AudenaertKittaneh2017} in full generality. Table~\ref{tab:summary} summarizes the five main theorems proved below.
+This paper develops four main contributions building on and extending \cite{Bourin2009,Audenaert2015,AudenaertKittaneh2017}, summarized in Table~\ref{tab:summary}.
 
 \begin{table}[htbp]
 \centering
 \small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.40\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.29\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}@{}}
 \toprule
-\textbf{Problem} & \textbf{Resolution} & \textbf{Main Mechanism and Sharpness} \\
+\textbf{Topic} & \textbf{Result} & \textbf{Scope, Mechanism, and Limitations} \\
 \midrule
-Bourin Q3 (2-factor \& symmetrized) / AK Problem~2 & \textbf{Affirmative (Global)} (Theorem~\ref{thm:main1}) & Weak majorization chain via $t^{1/2}$ subadditivity, Kubo-Ando superadditivity, and Ando-Hiai log-majorization for all $m \ge 1$, $n \ge 1$, $r \ge 1/2$. Critical exponent $r_* = 1/2$ and commutativity $[A_j, B_j]=0$ are exact. \\
+Geometric-mean refinement of Audenaert (2015) and Bourin Q3 ($k = 2$) & \textbf{Sharp Chain for $r \ge 1/2$} (Theorem~\ref{thm:main1}, Corollary~\ref{cor:bourin-q3}) & Inserts $(S \sharp T)^{2r}$ into Audenaert's $r = 1$ inequality down to the exact critical exponent $r_* = 1/2$ for all $m, n \ge 1$; covers $k = 2$ of \eqref{eq:q3-kfactor} for all $n$. Sharpness of $r_* = 1/2$ and commutativity $[A_j, B_j] = 0$ proved explicitly. \\
 \addlinespace[4pt]
-Equality cases for Theorem~\ref{thm:main1} & \textbf{Complete Classification} (Theorem~\ref{thm:equality}) & For all $r \ge 1$ and strictly increasing UI norms: $\|L^r\| = \|(S^{1/2}TS^{1/2})^r\| \iff A_i B_j = 0$ ($i \neq j$); $\|(S^{1/2}TS^{1/2})^r\| = \||ST|^r\| \iff ST = TS$. \\
+Equality cases of Theorem~\ref{thm:main1} & \textbf{Equality Characterization ($r \ge 1$)} (Theorem~\ref{thm:equality}) & For all $r \ge 1$ and strictly increasing UI norms: $\|L^r\| = \|(S^{1/2}TS^{1/2})^r\| \iff A_i B_j = 0$ ($i \neq j$); for $S, T > 0$, $\|(S\sharp T)^{2r}\| = \|(S^{1/2}TS^{1/2})^r\| \iff ST = TS$ via an exact commutator identity; $\|(S^{1/2}TS^{1/2})^r\| = \||ST|^r\| \iff ST = TS$. \\
 \addlinespace[4pt]
-Bourin Q3 ($k \ge 3$ factors) & \textbf{Sharp Dichotomy} (Theorems~\ref{thm:karcher}, \ref{thm:k3-refutation}, \ref{thm:2x2-kfactor}) & Positive: universal Karcher / log-Euclidean chain ($r \ge 1/k$, sharp); full $k$-factor power inequality in $\M_2^+$ (all UI norms) and all-$n$ trace norm at $k = 3$. Negative: general commuting $k$-tuples fail for all $k \ge 3, n \ge 2$ (Schatten-$p$ holds iff $p = 1$ at $k = 3, m = 2$; exponential blowup in $k = 3d$, $k = 9$ trace failure; polynomial blowup in $n = 2^r$). \\
+Multivariable $k \ge 3$ factors & \textbf{Dichotomy and $2 \times 2$ Resolution} (Theorems~\ref{thm:karcher}, \ref{thm:k3-refutation}, \ref{thm:2x2-kfactor}) & Positive: Karcher / log-Euclidean chain for all $k, m, n$ and $r \ge 1/k$ (sharp); full $k$-factor power inequality \eqref{eq:q3-kfactor} on $\M_2^+$ (all $k \ge 2$, $p_i, q_i \ge 0$, all UI norms) and all-$n$ trace norm at $k = 3$. Negative: general commuting $k$-tuple product inequality fails for all $k \ge 3, n \ge 2$ (Schatten-$p$ holds iff $p = 1$ at $k = 3, m = 2$; exponential blowup in $k = 3d$, $k = 9$ trace failure; polynomial blowup in $n = 2^r$). Power case \eqref{eq:q3-kfactor} for $n \ge 3, k \ge 3$ remains open. \\
 \addlinespace[4pt]
-Bourin Q1 (positive linear maps, $\mathcal{F}_k \to \mathcal{F}_n$) & \textbf{Complete Classification} (Theorem~\ref{thm:q1}) & Holds universally on $\M_n^+$ iff $\|\cdot\| = c\,\|\cdot\|_\infty$: affirmative 4-line proof for $\|\cdot\|_\infty$; completely positive refutations for every other UI norm for all $n \ge 1, k \ge 2$ (plus full-algebra analysis in Remark~\ref{rem:q1-full}). \\
-\addlinespace[4pt]
-Bourin Q2 (liftings, $\mathcal{E}_k$) & \textbf{Refuted (All $n$, All Norms)} (Theorem~\ref{thm:q2}) & Fails for all $n = k \ge 1$ and every UI norm (including $\|\cdot\|_\infty$) under both literal and intended readings via $\Phi(M) = \frac{1}{2}M$, $l(Y) = 2Y$; contractive-lifting variant also fails for $k > n \ge 1$ for all non-$\|\cdot\|_\infty$ norms. \\
+Bourin Q1 and Q2 (positive linear maps and liftings) & \textbf{Conditional Classifications} (Theorems~\ref{thm:q1}, \ref{thm:q2}; Remark~\ref{rem:q1-full}) & Q1 positive-cone reading: holds iff $\|\cdot\| = c\,\|\cdot\|_\infty$; full-algebra reading: holds for all norms iff $k \le n$, and for $k > n$ iff $\|\cdot\| = c\,\|\cdot\|_\infty$. Q2: resolved under literal, expansive-lifting, and contractive-lifting readings across all $(n, k)$ and norms (including $\|\cdot\|_\infty$), with the narrow surjective subcase $k < n < 2k$ noted explicitly. \\
 \bottomrule
 \end{tabular}
-\caption{Overview of the complete resolution of Bourin (2009) Questions~1 to~3 and Audenaert-Kittaneh Problem~2.}
+\caption{Overview of results on Bourin (2009) Questions~1 to~3 and Audenaert's commuting-pairs inequality.}
 \label{tab:summary}
 \end{table}
 
@@ -131,7 +135,7 @@ For $X \in \M_n$, let $s_1(X) \ge \dots \ge s_n(X) \ge 0$ denote its singular va
   \item $X \prec_w Y$ (\emph{weak majorization}) if $\sum_{i=1}^\ell \lambda_i(X) \le \sum_{i=1}^\ell \lambda_i(Y)$ for every $\ell = 1, \dots, n$;
   \item $X \prec_{\log} Y$ (\emph{weak log-majorization}) if $\prod_{i=1}^\ell \lambda_i(X) \le \prod_{i=1}^\ell \lambda_i(Y)$ for every $\ell = 1, \dots, n$.
 \end{itemize}
-By Ky Fan's dominance theorem \cite[Theorem~IV.2.2]{Bhatia1997}, $X \prec_w Y$ holds if and only if $\|X\| \le \|Y\|$ for every unitarily invariant norm $\|\cdot\|$ on $\M_n$. By von Neumann's theorem \cite[Theorem~IV.2.1]{Bhatia1997}, every unitarily invariant norm on $\M_n$ has the form $\|X\| = \Psi(s_1(X), \dots, s_n(X))$ for a symmetric gauge function $\Psi: \R^n \to [0, \infty)$. We say that $\|\cdot\|$ is \emph{strictly increasing} if whenever $0 \le x_i \le y_i$ for all $i = 1, \dots, n$ with $x_j < y_j$ for at least one $j$, one has $\Psi(x) < \Psi(y)$. Every Schatten $p$-norm ($1 \le p < \infty$), including the trace norm $\|\cdot\|_1$ and Hilbert-Schmidt norm $\|\cdot\|_2$, is strictly increasing, whereas $\|\cdot\|_\infty$ and the Ky Fan norms $\|\cdot\|_{(j)}$ ($1 \le j < n$) are not.
+By Ky Fan's dominance theorem \cite[Theorem~IV.2.2]{Bhatia1997}, $X \prec_w Y$ holds if and only if $\|X\| \le \|Y\|$ for every unitarily invariant norm $\|\cdot\|$ on $\M_n$. By von Neumann's theorem \cite[Theorem~IV.2.1]{Bhatia1997}, every unitarily invariant norm on $\M_n$ has the form $\|X\| = \Psi(s_1(X), \dots, s_n(X))$ for a symmetric gauge function $\Psi: \R^n \to [0, \infty)$. We call $\|\cdot\|$ \emph{strictly increasing} if whenever $0 \le x_i \le y_i$ for all $i = 1, \dots, n$ with $x_j < y_j$ for at least one $j$, one has $\Psi(x) < \Psi(y)$. Every Schatten $p$-norm ($1 \le p < \infty$), including the trace norm $\|\cdot\|_1$ and Hilbert-Schmidt norm $\|\cdot\|_2$, is strictly increasing, whereas $\|\cdot\|_\infty$ and the Ky Fan norms $\|\cdot\|_{(j)}$ ($1 \le j < n$) are not.
 
 For $X, Y \in \M_n^{++}$, the \emph{Kubo-Ando geometric mean} \cite{KuboAndo1980,PuszWoronowicz1975} is
 \[
@@ -139,7 +143,7 @@ For $X, Y \in \M_n^{++}$, the \emph{Kubo-Ando geometric mean} \cite{KuboAndo1980
 \]
 which extends to $X, Y \in \M_n^+$ via the monotone limit $X \sharp Y := \lim_{\varepsilon \to 0^+} (X + \varepsilon I_n) \sharp (Y + \varepsilon I_n)$. When $X$ and $Y$ commute, $X \sharp Y = X^{1/2} Y^{1/2} = (XY)^{1/2}$.
 
-To keep our proof of Theorem~\ref{thm:main1} completely self-contained, we record short proofs of three standard ingredients.
+To keep our proof of Theorem~\ref{thm:main1} self-contained, we record short proofs of three standard ingredients.
 
 \begin{lemma}[Variational Superadditivity of the Geometric Mean \cite{PuszWoronowicz1975,KuboAndo1980}]\label{lem:geo-superadd}
 For $X, Y \in \M_n^{++}$,
@@ -153,7 +157,7 @@ in the Loewner order. Consequently, for all $A_1, \dots, A_m, B_1, \dots, B_m \i
 \end{lemma}
 
 \begin{proof}
-By the Schur complement criterion for $X > 0$, the block matrix $\bigl(\begin{smallmatrix} X & H \\ H & Y \end{smallmatrix}\bigr)$ is positive semidefinite if and only if $H X^{-1} H \le Y$. Multiplying on both sides by $X^{-1/2}$ and setting $K = X^{-1/2} H X^{-1/2} = K^*$ and $M = X^{-1/2} Y X^{-1/2} > 0$, this condition is equivalent to $K^2 \le M$. Since $K \le |K| = (K^2)^{1/2}$ for every Hermitian $K$ and $t \mapsto t^{1/2}$ is operator monotone on $[0, \infty)$ (by the integral representation $t^{1/2} = \frac{1}{\pi}\int_0^\infty \frac{t}{t+s} s^{-1/2}\,\mathrm{d}s$), $K^2 \le M$ implies $K \le (K^2)^{1/2} \le M^{1/2}$, hence $H = X^{1/2} K X^{1/2} \le X^{1/2} M^{1/2} X^{1/2} = X \sharp Y$. Conversely, $H = X \sharp Y$ gives $K = M^{1/2}$, so $K^2 = M$ and the block matrix is positive semidefinite, proving \eqref{eq:pw-var}. Summing $\bigl(\begin{smallmatrix} A_j & A_j \sharp B_j \\ A_j \sharp B_j & B_j \end{smallmatrix}\bigr) \ge 0$ over $j = 1, \dots, m$ yields
+By the Schur complement criterion for $X > 0$, the block matrix $\bigl(\begin{smallmatrix} X & H \\ H & Y \end{smallmatrix}\bigr)$ is positive semidefinite if and only if $H X^{-1} H \le Y$. Multiplying on both sides by $X^{-1/2}$ and setting $K = X^{-1/2} H X^{-1/2} = K^*$ and $M = X^{-1/2} Y X^{-1/2} > 0$, this condition is equivalent to $K^2 \le M$. Since $K \le |K| = (K^2)^{1/2}$ for every Hermitian $K$ and $t \mapsto t^{1/2}$ is operator monotone on $[0, \infty)$ (via $t^{1/2} = \frac{1}{\pi}\int_0^\infty \frac{t}{t+s} s^{-1/2}\,\mathrm{d}s$), $K^2 \le M$ implies $K \le (K^2)^{1/2} \le M^{1/2}$, hence $H = X^{1/2} K X^{1/2} \le X^{1/2} M^{1/2} X^{1/2} = X \sharp Y$. Conversely, $H = X \sharp Y$ gives $K = M^{1/2}$, so $K^2 = M$ and the block matrix is positive semidefinite, proving \eqref{eq:pw-var}. Summing $\bigl(\begin{smallmatrix} A_j & A_j \sharp B_j \\ A_j \sharp B_j & B_j \end{smallmatrix}\bigr) \ge 0$ over $j = 1, \dots, m$ yields
 \[
   \begin{pmatrix} \sum_{j=1}^m A_j & \sum_{j=1}^m (A_j \sharp B_j) \\ \sum_{j=1}^m (A_j \sharp B_j) & \sum_{j=1}^m B_j \end{pmatrix} \;\ge\; 0,
 \]
@@ -169,17 +173,17 @@ and equivalently $(S \sharp T)^2 \prec_{\log} S^{1/2} T S^{1/2}$.
 \end{lemma}
 
 \begin{proof}
-First we check the top eigenvalue ($\ell = 1$). Let $t = \|S^{1/2} T^{1/2}\|_\infty = \lambda_1(S^{1/2} T S^{1/2})^{1/2} > 0$. Then $S^{1/2} T S^{1/2} \le t^2 I_n$, so multiplying on both sides by $S^{-1/2}$ gives $T \le t^2 S^{-1}$. By the monotonicity of the geometric mean in the second argument (an immediate consequence of \eqref{eq:pw-var} or operator monotonicity of $t^{1/2}$),
+First we check the top eigenvalue ($\ell = 1$). Let $t = \|S^{1/2} T^{1/2}\|_\infty = \lambda_1(S^{1/2} T S^{1/2})^{1/2} > 0$. Then $S^{1/2} T S^{1/2} \le t^2 I_n$, so multiplying on both sides by $S^{-1/2}$ gives $T \le t^2 S^{-1}$. By monotonicity of the geometric mean in the second argument (from \eqref{eq:pw-var}),
 \[
   S \sharp T \;\le\; S \sharp (t^2 S^{-1}) \;=\; S^{1/2}\bigl(S^{-1/2} (t^2 S^{-1}) S^{-1/2}\bigr)^{1/2} S^{1/2} \;=\; t\, I_n,
 \]
 so $\lambda_1(S \sharp T) \le t = \lambda_1(|S^{1/2} T^{1/2}|)$.
 
-Now fix any $1 \le \ell \le n$ and pass to the $\ell$-th antisymmetric tensor power (compound matrix) $\Lambda^\ell$. Because $\Lambda^\ell$ is a multiplicative $*$-homomorphism preserving positive definiteness and continuous functional calculus on $\M_n^{++}$, we have $\Lambda^\ell(S \sharp T) = (\Lambda^\ell S) \sharp (\Lambda^\ell T)$ and $\Lambda^\ell(|S^{1/2} T^{1/2}|) = |(\Lambda^\ell S)^{1/2} (\Lambda^\ell T)^{1/2}|$. Applying the $\ell = 1$ bound to $\Lambda^\ell S$ and $\Lambda^\ell T$ gives
+Now fix any $1 \le \ell \le n$ and pass to the $\ell$-th antisymmetric tensor power (compound matrix) $\Lambda^\ell$. Because $\Lambda^\ell$ is multiplicative ($\Lambda^\ell(XY) = (\Lambda^\ell X)(\Lambda^\ell Y)$), $*$-preserving ($\Lambda^\ell(X^*) = (\Lambda^\ell X)^*$), and preserves positive definiteness, it commutes with inverses and positive real powers on $\M_n^{++}$ (diagonalizing $X = U \diag(\lambda_1, \dots, \lambda_n) U^*$ gives $\Lambda^\ell(X^p) = (\Lambda^\ell U)\diag(\prod_{i \in I} \lambda_i^p)(\Lambda^\ell U)^* = (\Lambda^\ell X)^p$). Hence $\Lambda^\ell(S \sharp T) = (\Lambda^\ell S) \sharp (\Lambda^\ell T)$ and $\Lambda^\ell(|S^{1/2} T^{1/2}|) = |(\Lambda^\ell S)^{1/2} (\Lambda^\ell T)^{1/2}|$. Applying the $\ell = 1$ bound to $\Lambda^\ell S$ and $\Lambda^\ell T$ gives
 \[
   \prod_{i=1}^\ell \lambda_i(S \sharp T) \;=\; \lambda_1\bigl(\Lambda^\ell(S \sharp T)\bigr) \;\le\; \lambda_1\bigl(\Lambda^\ell|S^{1/2} T^{1/2}|\bigr) \;=\; \prod_{i=1}^\ell \lambda_i\bigl(|S^{1/2} T^{1/2}|\bigr).
 \]
-Squaring both sides gives $(S \sharp T)^2 \prec_{\log} (S^{1/2} T^{1/2})^* (S^{1/2} T^{1/2}) \sim S^{1/2} T S^{1/2}$.
+Squaring both sides gives $(S \sharp T)^2 \prec_{\log} |S^{1/2} T^{1/2}|^2 = T^{1/2} S T^{1/2} \sim S^{1/2} T S^{1/2}$.
 \end{proof}
 
 \begin{lemma}[Convex Preservation and Strict Monotonicity under Weak Majorization]\label{lem:wkmaj-convex}
@@ -192,17 +196,17 @@ Let $X, Y \in \M_n^+$.
 \end{lemma}
 
 \begin{proof}
-Parts (i) and (ii) are standard (see \cite[Theorem~II.3.1 and Example~II.3.5]{Bhatia1997}). For (iii), since $\lambda(X) \prec_w \lambda(Y)$ on $\R_{\ge 0}^n$, there exists a nonincreasing vector $z = (z_1, \dots, z_n) \in \R_{\ge 0}^n$ such that $\lambda(X) \prec z$ (strong majorization: $\sum_{i=1}^\ell \lambda_i(X) \le \sum_{i=1}^\ell z_i$ for all $\ell < n$ and $\sum_{i=1}^n \lambda_i(X) = \sum_{i=1}^n z_i$) and $z_i \le \lambda_i(Y)$ for every $i = 1, \dots, n$ \cite[Theorem~II.3.1]{Bhatia1997}. Since $\sum_{i=1}^n z_i = \Tr(X) < \Tr(Y) = \sum_{i=1}^n \lambda_i(Y)$, there is at least one index $j$ with $z_j < \lambda_j(Y)$. For any $r \ge 1$, the function $t \mapsto t^r$ is convex and strictly increasing on $[0, \infty)$, so $\lambda(X)^r \prec_w z^r$ (by part (ii)), while $z_i^r \le \lambda_i(Y)^r$ for all $i$ with strict inequality $z_j^r < \lambda_j(Y)^r$. Letting $\Psi$ be the symmetric gauge function of $\|\cdot\|$, Ky Fan dominance gives $\|X^r\| = \Psi(\lambda(X)^r) \le \Psi(z^r) < \Psi(\lambda(Y)^r) = \|Y^r\|$.
+Parts (i) and (ii) are standard \cite[Theorem~II.3.1 and Example~II.3.5]{Bhatia1997}. For (iii), let $X_\ell = \sum_{i=1}^\ell \lambda_i(X)$ and $Y_\ell = \sum_{i=1}^\ell \lambda_i(Y)$ for $\ell = 1, \dots, n$ (with $X_0 = Y_0 = 0$). Define $Z_\ell := \min(Y_\ell, X_n)$ for $0 \le \ell \le n$ and set $z_\ell := Z_\ell - Z_{\ell-1}$ for $\ell = 1, \dots, n$. Because $Y_\ell$ is nondecreasing and concave in $\ell$ (as $\lambda_1(Y) \ge \dots \ge \lambda_n(Y) \ge 0$), $Z_\ell$ is nondecreasing and concave in $\ell$, so $z_1 \ge \dots \ge z_n \ge 0$. Moreover, $z_\ell \le Y_\ell - Y_{\ell-1} = \lambda_\ell(Y)$ for every $\ell$; since $X_\ell \le Y_\ell$ and $X_\ell \le X_n$, we have $X_\ell \le Z_\ell$ for all $\ell < n$ with $X_n = Z_n$ (using $X_n < Y_n$), so $\lambda(X) \prec z$ (strong majorization). Since $\sum_{\ell=1}^n z_\ell = X_n < Y_n = \sum_{\ell=1}^n \lambda_\ell(Y)$, at least one index $j$ satisfies $z_j < \lambda_j(Y)$. For any $r \ge 1$, the map $t \mapsto t^r$ is convex and strictly increasing on $[0, \infty)$, so $\lambda(X)^r \prec_w z^r$ by part (ii), while $0 \le z_i^r \le \lambda_i(Y)^r$ for all $i$ with $z_j^r < \lambda_j(Y)^r$. Letting $\Psi$ be the symmetric gauge function of $\|\cdot\|$, Ky Fan dominance gives $\|X^r\| = \Psi(\lambda(X)^r) \le \Psi(z^r) < \Psi(\lambda(Y)^r) = \|Y^r\|$.
 \end{proof}
 
-\section{Affirmative Resolution of Bourin Question~3 and Audenaert-Kittaneh Problem~2}
+\section{Geometric-Mean Refinement Down to the Critical Exponent \texorpdfstring{$r_* = 1/2$}{r* = 1/2}}
 
-We now prove our first main theorem, which resolves Bourin's Question~3 (both the basic product form \eqref{eq:q3-basic} and the stronger symmetrized form \eqref{eq:q3-sym}) and Audenaert-Kittaneh Problem~2 in complete generality across all dimensions, arbitrary numbers $m \ge 1$ of commuting summands, and all exponents $r \ge 1/2$, while establishing exact sharpness of both the critical exponent $r_* = 1/2$ and the commutativity hypothesis $[A_j, B_j] = 0$.
+Audenaert \cite{Audenaert2015} proved \eqref{eq:audenaert-2015} at exponent $r = 1$ via diagonal-pinching majorization. Our first theorem gives a short geometric-mean proof that refines Audenaert's bound by inserting the Kubo-Ando geometric mean $(S \sharp T)^{2r}$ and extending weak majorization down to the exact critical exponent $r_* = 1/2$, while proving sharpness of both $r_* = 1/2$ and pairwise commutativity.
 
 \begin{theorem}[Universal Weak Majorization Chain, Critical Exponent, and Sharpness]\label{thm:main1}
 Let $n, m \ge 1$.
 \begin{enumerate}[label=\textup{(\alph*)}, leftmargin=2.2em]
-  \item \textbf{Universal Weak Majorization Chain.} For all $A_1, \dots, A_m, B_1, \dots, B_m \in \M_n^+$ such that $A_j B_j = B_j A_j$ for every $j = 1, \dots, m$, set $S = \sum_{j=1}^m A_j$ and $T = \sum_{j=1}^m B_j$. Then for every real exponent $r \ge 1/2$,
+  \item \textbf{Geometric-Mean Weak Majorization Chain.} For all $A_1, \dots, A_m, B_1, \dots, B_m \in \M_n^+$ such that $A_j B_j = B_j A_j$ for every $j = 1, \dots, m$, set $S = \sum_{j=1}^m A_j$ and $T = \sum_{j=1}^m B_j$. Then for every real exponent $r \ge 1/2$,
   \begin{equation}\label{eq:thm1-chain}
     \Bigl(\sum_{j=1}^m A_j B_j\Bigr)^{\!r} \;\prec_w\; (S \sharp T)^{2r} \;\prec_w\; \bigl(S^{1/2} T S^{1/2}\bigr)^r \;\prec_w\; |ST|^r.
   \end{equation}
@@ -213,15 +217,15 @@ Let $n, m \ge 1$.
 
   \item \textbf{Exact Sharpness of the Critical Exponent $r_* = 1/2$.} For every $k \ge 2$ and every $r \in (0, 1/k)$, the trace-norm inequality $\Tr((A^k + B^k)^r) \le \Tr((A + B)^{kr})$ fails in $\M_2^+$. Specifically, with $A_\varepsilon = \varepsilon\,\diag(1, 0)$ and $B = \frac{1}{2}\bigl(\begin{smallmatrix} 1 & 1 \\ 1 & 1 \end{smallmatrix}\bigr)$,
   \begin{equation}\label{eq:subcritical-asymp}
-    \Tr\bigl((A_\varepsilon^k + B^k)^r\bigr) - \Tr\bigl((A_\varepsilon + B)^{kr}\bigr) \;=\; \bigl(2^{-r} - 2^{-kr}\bigr)\varepsilon^{kr} - \frac{kr}{2}\,\varepsilon + o(\varepsilon^{kr}) \;>\; 0
+    \Tr\bigl((A_\varepsilon^k + B^k)^r\bigr) - \Tr\bigl((A_\varepsilon + B)^{kr}\bigr) \;=\; \bigl(2^{-r} - 2^{-kr}\bigr)\varepsilon^{kr} + o(\varepsilon^{kr}) \;>\; 0
   \end{equation}
-  as $\varepsilon \to 0^+$. In particular, for $k = 2$, $(A^2 + B^2)^r \prec_w (A + B)^{2r}$ fails for every $r \in (0, 1/2)$. At $\varepsilon = 1, k = 2$, $\det((A_1 + B)^2) = 1/4 < 1/2 = \det(A_1^2 + B^2)$ and $\lambda_2((A_1 + B)^2) < \lambda_2(A_1^2 + B^2)$, so neither weak log-majorization nor individual singular-value domination holds in \eqref{eq:thm1-chain}.
+  as $\varepsilon \to 0^+$. When $k = 2$ and $A_1 = B_1 = A_\varepsilon$, $A_2 = B_2 = B$, we have $S = T = A_\varepsilon + B$, so all three right-hand matrices in \eqref{eq:thm1-chain} coincide with $(A_\varepsilon + B)^{2r}$ and every link of \eqref{eq:thm1-chain} fails simultaneously for every $r \in (0, 1/2)$. At $\varepsilon = 1, k = 2$, $\det((A_1 + B)^2) = 1/4 < 1/2 = \det(A_1^2 + B^2)$ and $\lambda_2((A_1 + B)^2) < \lambda_2(A_1^2 + B^2)$, showing that neither weak log-majorization nor individual singular-value domination holds in \eqref{eq:thm1-chain}.
 
   \item \textbf{Exact Sharpness of Pairwise Commutativity.} The pairwise commutativity condition $[A_j, B_j] = 0$ in \textup{(a)} cannot be omitted even if $A_j B_j$ is replaced by the positive semidefinite symmetrized product $A_j^{1/2} B_j A_j^{1/2}$: there exist four rank-one orthogonal projections $A_1, B_1, A_2, B_2 \in \M_2^+$ (and strictly positive definite perturbations $A_j + \varepsilon I_2$, $B_j + \varepsilon I_2$ for all small $\varepsilon > 0$) such that $L = A_1^{1/2} B_1 A_1^{1/2} + A_2^{1/2} B_2 A_2^{1/2}$ and $ST = (A_1 + A_2)(B_1 + B_2)$ satisfy $ST = \frac{1}{2} I_2$, $\Tr(L) = \Tr(ST) = 1$, $\det(L) = \frac{1}{8} < \frac{1}{4} = \det(ST)$, $\|L\|_2^2 = \frac{3}{4} > \frac{1}{2} = \|ST\|_2^2$, and $\|L\|_\infty = \frac{2+\sqrt{2}}{4} > \frac{1}{2} = \|ST\|_\infty$, violating $\|L\| \le \|ST\|$ for every Schatten $p$-norm with $p \in (1, \infty]$.
 \end{enumerate}
 \end{theorem}
 
-\begin{corollary}[Affirmative Resolution of Bourin Question~3 and Audenaert-Kittaneh Problem~2]\label{cor:bourin-q3}
+\begin{corollary}[Two-Factor Bourin Question~3 and Audenaert-Kittaneh Problem~2 for All \texorpdfstring{$r \ge 1/2$}{r >= 1/2}]\label{cor:bourin-q3}
 For all $n \ge 1$, all $A, B \in \M_n^+$, all real exponents $p_1, p_2, q_1, q_2 \ge 0$, all $r \ge 1/2$, and every unitarily invariant norm $\|\cdot\|$ on $\M_n$,
 \begin{align*}
   \bigl\|(A^{p_1 + p_2} + B^{q_1 + q_2})^r\bigr\|
@@ -229,11 +233,11 @@ For all $n \ge 1$, all $A, B \in \M_n^+$, all real exponents $p_1, p_2, q_1, q_2
   &\;\le\; \bigl\|\bigl((A^{p_1} + B^{q_1})^{1/2}(A^{p_2} + B^{q_2})(A^{p_1} + B^{q_1})^{1/2}\bigr)^r\bigr\| \\
   &\;\le\; \bigl\||(A^{p_1} + B^{q_1})(A^{p_2} + B^{q_2})|^r\bigr\|.
 \end{align*}
-In particular, setting $p_1 = q_1 = p$, $p_2 = q_2 = q$, and $r = 1$ proves both \eqref{eq:q3-basic} and \eqref{eq:q3-sym}.
+In particular, this settles the $k = 2$ case of \eqref{eq:q3-kfactor} for all $n \ge 1$ and $r \ge 1/2$, and at $p_1 = q_1 = p$, $p_2 = q_2 = q$, $r = 1$ recovers Audenaert's resolution \cite{Audenaert2015} of \eqref{eq:q3-basic} and \eqref{eq:q3-sym} with the intermediate geometric-mean term $(A^p+B^p) \sharp (A^q+B^q)$.
 \end{corollary}
 
 \begin{proof}[Proof of Corollary~\ref{cor:bourin-q3}]
-Apply Theorem~\ref{thm:main1}(a) with $m = 2$, $A_1 = A^{p_1}$, $B_1 = A^{p_2}$, $A_2 = B^{q_1}$, and $B_2 = B^{q_2}$, noting that $[A^{p_1}, A^{p_2}] = 0$ and $[B^{q_1}, B^{q_2}] = 0$ (using the standard convention $X^0 = P_{\ran(X)}$ when $X$ is singular, or $X^0 = I_n$ which also commutes with every power of $X$).
+Apply Theorem~\ref{thm:main1}(a) with $m = 2$, $A_1 = A^{p_1}$, $B_1 = A^{p_2}$, $A_2 = B^{q_1}$, and $B_2 = B^{q_2}$, noting that $[A^{p_1}, A^{p_2}] = 0$ and $[B^{q_1}, B^{q_2}] = 0$ under either zero-exponent convention $X^0 = P_{\ran(X)}$ or $X^0 = I_n$.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main1}]
@@ -241,15 +245,15 @@ Apply Theorem~\ref{thm:main1}(a) with $m = 2$, $A_1 = A^{p_1}$, $B_1 = A^{p_2}$,
 \[
   (A_j B_j)^{1/2} \;=\; A_j^{1/2} B_j^{1/2} \;=\; A_j \sharp B_j.
 \]
-Applying Bourin's subadditivity theorem \eqref{eq:bourin-thm11} with $Z_j = I_n$ and the nonnegative concave function $f(t) = t^{1/2}$ on $[0, \infty)$ (equivalently \cite[Theorem~2.1]{BourinUchiyama2007} / \cite[Theorem~1.1]{Bourin2009}) to the positive definite matrices $X_j = A_j B_j$ gives
+Applying \eqref{eq:bourin-thm11} with $Z_j = I_n$ and the nonnegative concave function $f(t) = t^{1/2}$ on $[0, \infty)$ \cite[Theorem~2.1]{BourinUchiyama2007} to $X_j = A_j B_j$ gives
 \begin{equation}\label{eq:step1-sqrt}
   \Bigl(\sum_{j=1}^m A_j B_j\Bigr)^{\!1/2} \;\prec_w\; \sum_{j=1}^m (A_j B_j)^{1/2} \;=\; \sum_{j=1}^m (A_j \sharp B_j).
 \end{equation}
-By Lemma~\ref{lem:geo-superadd}, $\sum_{j=1}^m (A_j \sharp B_j) \le S \sharp T$ in the Loewner order; by Weyl's monotonicity theorem, Loewner dominance implies eigenvalue-by-eigenvalue dominance and hence weak majorization:
+By Lemma~\ref{lem:geo-superadd}, $\sum_{j=1}^m (A_j \sharp B_j) \le S \sharp T$ in the Loewner order, whence by Weyl's monotonicity theorem,
 \begin{equation}\label{eq:step2-loewner}
   \sum_{j=1}^m (A_j \sharp B_j) \;\prec_w\; S \sharp T.
 \end{equation}
-Next, Lemma~\ref{lem:ando-hiai} yields $S \sharp T \prec_{\log} |S^{1/2} T^{1/2}|$, and Lemma~\ref{lem:wkmaj-convex}(i) converts weak log-majorization into weak majorization:
+Next, Lemma~\ref{lem:ando-hiai} yields $S \sharp T \prec_{\log} |S^{1/2} T^{1/2}|$, and Lemma~\ref{lem:wkmaj-convex}(i) gives
 \begin{equation}\label{eq:step3-ah}
   S \sharp T \;\prec_w\; \bigl|S^{1/2} T^{1/2}\bigr|.
 \end{equation}
@@ -257,7 +261,7 @@ Combining \eqref{eq:step1-sqrt}, \eqref{eq:step2-loewner}, and \eqref{eq:step3-a
 \[
   \Bigl(\sum_{j=1}^m A_j B_j\Bigr)^{\!1/2} \;\prec_w\; S \sharp T \;\prec_w\; \bigl|S^{1/2} T^{1/2}\bigr|.
 \]
-For any $r \ge 1/2$, the map $\varphi(t) = t^{2r}$ is convex and nondecreasing on $[0, \infty)$. Applying Lemma~\ref{lem:wkmaj-convex}(ii) produces
+For any $r \ge 1/2$, $\varphi(t) = t^{2r}$ is convex and nondecreasing on $[0, \infty)$, so Lemma~\ref{lem:wkmaj-convex}(ii) produces
 \[
   \Bigl(\sum_{j=1}^m A_j B_j\Bigr)^{\!r} \;\prec_w\; (S \sharp T)^{2r} \;\prec_w\; \bigl|S^{1/2} T^{1/2}\bigr|^{2r}.
 \]
@@ -265,7 +269,7 @@ Since $|S^{1/2} T^{1/2}|^2 = T^{1/2} S T^{1/2}$ is unitarily similar to $S^{1/2}
 
 For the third relation in \eqref{eq:thm1-chain}, note that $S^{1/2} T S^{1/2} = S^{-1/2} (ST) S^{1/2}$ is similar to $ST$, so $ST$ has real nonnegative eigenvalues $\lambda_i(ST) = \lambda_i(S^{1/2} T S^{1/2}) \ge 0$. By Weyl's multiplicative inequality \cite[Theorem~II.3.6]{Bhatia1997}, $\lambda(ST) \prec_{\log} s(ST)$, whence $\lambda(ST)^r \prec_{\log} s(ST)^r$ for every $r > 0$, and Lemma~\ref{lem:wkmaj-convex}(i) gives $(S^{1/2} T S^{1/2})^r \prec_w |ST|^r$.
 
-Finally, for general singular $A_j, B_j \in \M_n^+$ with $[A_j, B_j] = 0$, define $A_{j,\varepsilon} = A_j + \varepsilon I_n \in \M_n^{++}$ and $B_{j,\varepsilon} = B_j + \varepsilon I_n \in \M_n^{++}$ for $\varepsilon > 0$. Then $[A_{j,\varepsilon}, B_{j,\varepsilon}] = [A_j, B_j] = 0$, so \eqref{eq:thm1-chain} holds for $(A_{j,\varepsilon}, B_{j,\varepsilon})$. Letting $\varepsilon \to 0^+$ and using continuity of eigenvalues, singular values, and $S \sharp T = \lim_{\varepsilon \to 0^+} (S + m\varepsilon I_n) \sharp (T + m\varepsilon I_n)$ yields \eqref{eq:thm1-chain} in full generality. Ky Fan's dominance theorem yields \eqref{eq:thm1-norm}.
+Finally, for general $A_j, B_j \in \M_n^+$ with $[A_j, B_j] = 0$, set $A_{j,\varepsilon} = A_j + \varepsilon I_n \in \M_n^{++}$ and $B_{j,\varepsilon} = B_j + \varepsilon I_n \in \M_n^{++}$ for $\varepsilon > 0$. Then $[A_{j,\varepsilon}, B_{j,\varepsilon}] = [A_j, B_j] = 0$, so \eqref{eq:thm1-chain} holds for $(A_{j,\varepsilon}, B_{j,\varepsilon})$. Letting $\varepsilon \to 0^+$ and using continuity of eigenvalues, singular values, and the monotone limit $S \sharp T = \lim_{\varepsilon \to 0^+} (S + m\varepsilon I_n) \sharp (T + m\varepsilon I_n)$ yields \eqref{eq:thm1-chain} in full generality. Ky Fan's dominance theorem yields \eqref{eq:thm1-norm}.
 
 \medskip\noindent\textbf{Part (b).} Fix $k \ge 2$ and let $A_\varepsilon = \varepsilon\,\diag(1, 0)$ ($\varepsilon > 0$) and $B = \frac{1}{2}\bigl(\begin{smallmatrix} 1 & 1 \\ 1 & 1 \end{smallmatrix}\bigr)$, which is a rank-one orthogonal projection ($B^k = B$). Let $L_\varepsilon = A_\varepsilon^k + B^k = A_\varepsilon^k + B$ and $S_\varepsilon = A_\varepsilon + B$. Direct computation yields
 \[
@@ -286,7 +290,7 @@ Raising the eigenvalues to the powers $r$ and $kr$ respectively, we obtain
 \[
   \Tr(S_\varepsilon^{kr}) = 1 + \frac{kr}{2}\varepsilon + 2^{-kr}\varepsilon^{kr} + O(\varepsilon^2 + \varepsilon^{kr + 1}).
 \]
-When $0 < r < 1/k$, we have $0 < kr < 1 < k$, so $\varepsilon^{kr}$ strictly dominates both $\varepsilon$ and $\varepsilon^k$ as $\varepsilon \to 0^+$. Subtracting gives \eqref{eq:subcritical-asymp}, where $2^{-r} - 2^{-kr} > 0$ since $k \ge 2$ and $r > 0$. Thus $\Tr(L_\varepsilon^r) > \Tr(S_\varepsilon^{kr})$ for all sufficiently small $\varepsilon > 0$.
+When $0 < r < 1/k$, we have $0 < kr < 1 < k$, so both $\frac{kr}{2}\varepsilon$ and $\frac{r}{2}\varepsilon^k$ are $o(\varepsilon^{kr})$ as $\varepsilon \to 0^+$. Subtracting gives \eqref{eq:subcritical-asymp}, where $2^{-r} - 2^{-kr} > 0$ since $k \ge 2$ and $r > 0$. Thus $\Tr(L_\varepsilon^r) > \Tr(S_\varepsilon^{kr})$ for all sufficiently small $\varepsilon > 0$.
 
 At $\varepsilon = 1, k = 2$, both $A_1$ and $B$ are orthogonal projections, so $L_1 = A_1^2 + B^2 = A_1 + B = S_1 = \frac{1}{2}\bigl(\begin{smallmatrix} 3 & 1 \\ 1 & 1 \end{smallmatrix}\bigr)$, which has $\det(L_1) = 1/2$ and $\lambda_2(L_1) = 1 - \frac{\sqrt{2}}{2} \approx 0.2929$, whereas $\det(S_1^2) = (\det S_1)^2 = 1/4 < 1/2$ and $\lambda_2(S_1^2) = (1 - \frac{\sqrt{2}}{2})^2 = \frac{3 - 2\sqrt{2}}{2} \approx 0.0858 < \lambda_2(L_1)$.
 
@@ -303,23 +307,28 @@ Since $A_1^2 = A_1$ and $A_2^2 = A_2$, we have $A_j^{1/2} = A_j$, and exact matr
   S &= A_1 + A_2 = \frac{1}{2}\begin{pmatrix} 3 & -1 \\ -1 & 1 \end{pmatrix}, \qquad
   T = B_1 + B_2 = \frac{1}{2}\begin{pmatrix} 1 & 1 \\ 1 & 3 \end{pmatrix},
 \end{align*}
-so that $ST = \frac{1}{2} I_2$ is an exact scalar multiple of the identity (hence $S$ and $T$ commute and $S^{1/2} T S^{1/2} = ST = \frac{1}{2} I_2$). Comparing spectra, $L$ has eigenvalues $\frac{2 \pm \sqrt{2}}{4}$ while $ST$ has eigenvalues $(\frac{1}{2}, \frac{1}{2})$. Therefore $\Tr(L) = 1 = \Tr(ST)$, $\det(L) = \frac{1}{8} < \frac{1}{4} = \det(ST)$, $\|L\|_2^2 = \frac{3}{4} > \frac{1}{2} = \|ST\|_2^2$, and $\|L\|_\infty = \frac{2+\sqrt{2}}{4} > \frac{1}{2} = \|ST\|_\infty$. Indeed $ST \prec L$ (with strict majorization), so $\|L\|_p > \|ST\|_p$ for every $p \in (1, \infty]$ by strict convexity of $t \mapsto t^p$.
+so $ST = \frac{1}{2} I_2$ is an exact scalar multiple of the identity (hence $S$ and $T$ commute and $S^{1/2} T S^{1/2} = ST = \frac{1}{2} I_2$). Comparing spectra, $L$ has eigenvalues $\frac{2 \pm \sqrt{2}}{4}$ while $ST$ has eigenvalues $(\frac{1}{2}, \frac{1}{2})$. Therefore $\Tr(L) = 1 = \Tr(ST)$, $\det(L) = \frac{1}{8} < \frac{1}{4} = \det(ST)$, $\|L\|_2^2 = \frac{3}{4} > \frac{1}{2} = \|ST\|_2^2$, and $\|L\|_\infty = \frac{2+\sqrt{2}}{4} > \frac{1}{2} = \|ST\|_\infty$. Because $ST \prec L$ strictly, $\|L\|_p > \|ST\|_p$ for every $p \in (1, \infty]$ by strict convexity of $t \mapsto t^p$.
 
-Moreover, replacing $A_j, B_j$ by the strictly positive definite matrices $A_{j,\varepsilon} = A_j + \varepsilon I_2$, $B_{j,\varepsilon} = B_j + \varepsilon I_2$ ($\varepsilon > 0$) preserves the exact scalar product:
+Moreover, replacing $A_j, B_j$ by the strictly positive definite matrices $A_{j,\varepsilon} = A_j + \varepsilon I_2$, $B_{j,\varepsilon} = B_j + \varepsilon I_2$ ($\varepsilon > 0$) preserves the exact scalar product (since $S + T = 2 I_2$):
 \[
   (S + 2\varepsilon I_2)(T + 2\varepsilon I_2) \;=\; \Bigl(\frac{1}{2} + 4\varepsilon + 4\varepsilon^2\Bigr) I_2,
 \]
-so by continuity the strict violation $\|A_{1,\varepsilon}^{1/2} B_{1,\varepsilon} A_{1,\varepsilon}^{1/2} + A_{2,\varepsilon}^{1/2} B_{2,\varepsilon} A_{2,\varepsilon}^{1/2}\|_p > \|(S + 2\varepsilon I_2)(T + 2\varepsilon I_2)\|_p$ persists in $\M_2^{++}$ for all sufficiently small $\varepsilon > 0$ (certified explicitly at $\varepsilon = 1/100$ in Section~\ref{sec:verify}).
+so by continuity the strict violation $\|A_{1,\varepsilon}^{1/2} B_{1,\varepsilon} A_{1,\varepsilon}^{1/2} + A_{2,\varepsilon}^{1/2} B_{2,\varepsilon} A_{2,\varepsilon}^{1/2}\|_p > \|(S + 2\varepsilon I_2)(T + 2\varepsilon I_2)\|_p$ persists in $\M_2^{++}$ for all sufficiently small $\varepsilon > 0$ (certified at $\varepsilon = 1/100$ in Section~\ref{sec:verify}).
 \end{proof}
 
-\section{Complete Equality Characterization}
+\section{Equality Characterizations for \texorpdfstring{$r \ge 1$}{r >= 1}}
 
-For $r \ge 1$ and every strictly increasing unitarily invariant norm (including $\|\cdot\|_1$ and all Schatten $p$-norms with $1 \le p < \infty$), the cases of equality in Theorem~\ref{thm:main1}(a) admit a complete, elementary characterization.
+For $r \ge 1$ and every strictly increasing unitarily invariant norm (including $\|\cdot\|_1$ and all Schatten $p$-norms with $1 \le p < \infty$), we characterize the equality cases in the comparisons of Theorem~\ref{thm:main1}(a).
 
-\begin{theorem}[Complete Equality Characterization]\label{thm:equality}
+\begin{theorem}[Equality Characterizations for \texorpdfstring{$r \ge 1$}{r >= 1}]\label{thm:equality}
 Let $A_1, \dots, A_m, B_1, \dots, B_m \in \M_n^+$ satisfy $A_j B_j = B_j A_j$ for all $j = 1, \dots, m$, and set $L = \sum_{j=1}^m A_j B_j$, $S = \sum_{j=1}^m A_j$, and $T = \sum_{j=1}^m B_j$. Let $r \ge 1$ and let $\|\cdot\|$ be any strictly increasing unitarily invariant norm on $\M_n$ (in particular, $\|\cdot\|_p$ for any $1 \le p < \infty$).
 \begin{enumerate}[label=\textup{(\roman*)}, leftmargin=2.2em]
   \item Equality $\|L^r\| = \|(S^{1/2} T S^{1/2})^r\|$ holds if and only if $A_i B_j = 0$ for all $i \neq j$ (in which case $L = (S \sharp T)^2 = S^{1/2} T S^{1/2} = ST$).
+  \item If $S, T \in \M_n^{++}$, then
+  \begin{equation}\label{eq:commutator-trace-id}
+    \Tr\bigl(S^{1/2} T S^{1/2}\bigr) - \Tr\bigl((S \sharp T)^2\bigr) \;=\; \frac{1}{2}\bigl\|\bigl[S,\; (S^{-1/2} T S^{-1/2})^{1/2}\bigr]\bigr\|_2^2 \;\ge\; 0,
+  \end{equation}
+  and equality $\|(S \sharp T)^{2r}\| = \|(S^{1/2} T S^{1/2})^r\|$ holds if and only if $ST = TS$.
   \item Equality $\|(S^{1/2} T S^{1/2})^r\| = \||ST|^r\|$ holds if and only if $ST = TS$ (then $S^{1/2} T S^{1/2} = ST = |ST|$).
   \item In Bourin's power specialization ($m = 2$, $A_1 = A^p$, $B_1 = A^q$, $A_2 = B^p$, $B_2 = B^q$ with $p, q > 0$), equality holds in either
   \[
@@ -338,26 +347,37 @@ Conversely, suppose $\|L^r\| = \|(S^{1/2} T S^{1/2})^r\|$. By Theorem~\ref{thm:m
 \]
 If $A_i B_j \neq 0$ for some $i \neq j$, then $B_j^{1/2} A_i^{1/2} \neq 0$ (since $A_i B_j = A_i^{1/2}(B_j^{1/2} A_i^{1/2})^* B_j^{1/2}$), so $\Tr(L) < \Tr(S^{1/2} T S^{1/2})$. By Lemma~\ref{lem:wkmaj-convex}(iii), this forces $\|L^r\| < \|(S^{1/2} T S^{1/2})^r\|$, a contradiction. Therefore $A_i B_j = 0$ for all $i \neq j$.
 
-\medskip\noindent\textbf{Part (ii).} If $ST = TS$, then $S$ and $T$ are simultaneously unitarily diagonalizable, so $S^{1/2} T S^{1/2} = ST = |ST|$ and equality holds. Conversely, by Theorem~\ref{thm:main1}(a) at $r = 1$, $S^{1/2} T S^{1/2} \prec_w |ST|$. Let $ST = U |ST|$ be a polar decomposition with $U$ unitary, and write the spectral decomposition $|ST| = \sum_{i=1}^n s_i u_i u_i^*$ with $s_i = s_i(ST) \ge 0$. Then
+\medskip\noindent\textbf{Part (ii).} Set $W := S^{-1/2} T S^{-1/2} \in \M_n^{++}$ and $Q := W^{1/2} \in \M_n^{++}$, so $S \sharp T = S^{1/2} Q S^{1/2}$. By cyclic invariance of the trace,
+\begin{align*}
+  \Tr\bigl((S \sharp T)^2\bigr) &= \Tr(S^{1/2} Q S Q S^{1/2}) = \Tr(S Q S Q), \\
+  \Tr(S^{1/2} T S^{1/2}) &= \Tr(S \cdot S^{1/2} Q^2 S^{1/2}) = \Tr(S^2 Q^2).
+\end{align*}
+For any two Hermitian matrices $S$ and $Q$,
 \[
-  \Tr(S^{1/2} T S^{1/2}) \;=\; \Tr(ST) \;=\; \Tr(U |ST|) \;=\; \sum_{i=1}^n s_i \langle U u_i, u_i \rangle.
+  \|SQ - QS\|_2^2 \;=\; \Tr\bigl((QS - SQ)(SQ - QS)\bigr) \;=\; 2\Tr(S^2 Q^2) - 2\Tr(SQSQ),
 \]
-Since $|\langle U u_i, u_i \rangle| \le \|U u_i\|_2 \|u_i\|_2 = 1$ for every $i$, we have $\Tr(S^{1/2} T S^{1/2}) \le \sum_{i=1}^n s_i = \Tr(|ST|)$, with equality if and only if $\langle U u_i, u_i \rangle = 1$ (equivalently $U u_i = u_i$) for every $i$ with $s_i > 0$, i.e., $U |ST| = |ST|$, i.e., $ST = |ST| \in \M_n^+$. Since $S, T \in \M_n^+$, $ST$ is Hermitian if and only if $ST = (ST)^* = TS$. Thus if $ST \neq TS$, then $\Tr(S^{1/2} T S^{1/2}) < \Tr(|ST|)$, and Lemma~\ref{lem:wkmaj-convex}(iii) yields $\|(S^{1/2} T S^{1/2})^r\| < \||ST|^r\|$.
+which proves \eqref{eq:commutator-trace-id}. Since $W > 0$, $Q = W^{1/2}$ is a polynomial in $W$, so $[S, Q] = 0 \iff [S, W] = 0 \iff S^{1/2} T S^{-1/2} = S^{-1/2} T S^{1/2} \iff ST = TS$. Because $(S \sharp T)^2 \prec_w S^{1/2} T S^{1/2}$ by Theorem~\ref{thm:main1}(a), Lemma~\ref{lem:wkmaj-convex}(iii) implies that $\|(S \sharp T)^{2r}\| < \|(S^{1/2} T S^{1/2})^r\|$ whenever $ST \neq TS$; conversely $ST = TS$ implies $(S \sharp T)^2 = S^{1/2} T S^{1/2}$.
 
-\medskip\noindent\textbf{Part (iii).} By parts (i) and (ii), equality in either comparison holds if and only if $A^p B^q = 0$ and $B^p A^q = 0$. Since $p, q > 0$ and $A, B \in \M_n^+$, we have $\kerop(A^p) = \kerop(A)$ and $\ran(B^q) = \ran(B)$, so $A^p B^q = 0 \iff AB = 0$ (which also implies $BA = (AB)^* = 0$ and hence $B^p A^q = 0$).
+\medskip\noindent\textbf{Part (iii).} If $ST = TS$, then $S$ and $T$ are simultaneously unitarily diagonalizable, so $S^{1/2} T S^{1/2} = ST = |ST|$ and equality holds. Conversely, by Theorem~\ref{thm:main1}(a) at $r = 1$, $S^{1/2} T S^{1/2} \prec_w |ST|$. Let $ST = U |ST|$ be a polar decomposition with $U$ unitary, and write $|ST| = \sum_{i=1}^n s_i u_i u_i^*$ with $s_i = s_i(ST) \ge 0$. Since $\Tr(ST) = \Tr(S^{1/2} T S^{1/2}) \ge 0$ is real,
+\[
+  \Tr(S^{1/2} T S^{1/2}) \;=\; \operatorname{Re}\Tr(U |ST|) \;=\; \sum_{i=1}^n s_i \operatorname{Re}\langle U u_i, u_i \rangle \;\le\; \sum_{i=1}^n s_i \;=\; \Tr(|ST|),
+\]
+with equality if and only if $\operatorname{Re}\langle U u_i, u_i \rangle = 1$ (equivalently $U u_i = u_i$, since $\|U u_i\|_2 = \|u_i\|_2 = 1$) for every $i$ with $s_i > 0$, i.e., $U |ST| = |ST|$, i.e., $ST = |ST| \in \M_n^+$. Since $S, T \in \M_n^+$, $ST$ is Hermitian if and only if $ST = (ST)^* = TS$. Thus if $ST \neq TS$, then $\Tr(S^{1/2} T S^{1/2}) < \Tr(|ST|)$, and Lemma~\ref{lem:wkmaj-convex}(iii) yields $\|(S^{1/2} T S^{1/2})^r\| < \||ST|^r\|$.
+
+\medskip\noindent\textbf{Part (iv).} By parts (i) and (iii), equality in either comparison forces $A^p B^q = 0$ and $B^p A^q = 0$. Since $p, q > 0$ and $A, B \in \M_n^+$, we have $\kerop(A^p) = \kerop(A)$ and $\ran(B^q) = \ran(B)$, so $A^p B^q = 0 \iff AB = 0$ (which also implies $BA = (AB)^* = 0$ and $B^p A^q = 0$).
 \end{proof}
 
-\begin{remark}[Operator Norm Equality]\label{rem:op-norm-eq}
-For the operator norm $\|\cdot\|_\infty$ (which is not strictly increasing), equality $\|A^{p+q} + B^{p+q}\|_\infty = \|(A^p + B^p)(A^q + B^q)\|_\infty$ can occur without $AB = 0$: for instance, taking $A = 10 \oplus A_0$ and $B = 0 \oplus B_0$ with $\|A_0\|_\infty, \|B_0\|_\infty \le 1$ and $A_0 B_0 \neq 0$, the top singular value of both sides is determined purely by the leading scalar block ($10^{p+q}$).
+\begin{remark}[Scope of Theorem~\ref{thm:equality} and Operator-Norm Degeneracy]\label{rem:op-norm-eq}
+Theorem~\ref{thm:equality} characterizes equality for $r \ge 1$ in the outer comparison $\|L^r\| = \|(S^{1/2}TS^{1/2})^r\|$ and in both right-hand links $\|(S\sharp T)^{2r}\| = \|(S^{1/2}TS^{1/2})^r\|$ (for $S, T > 0$) and $\|(S^{1/2}TS^{1/2})^r\| = \||ST|^r\|$; characterizing equality in the isolated left link $\|L^r\| = \|(S\sharp T)^{2r}\|$ or in the range $r \in [1/2, 1)$ is not treated here. For the operator norm $\|\cdot\|_\infty$ (which is not strictly increasing), equality $\|A^{p+q} + B^{p+q}\|_\infty = \|(A^p + B^p)(A^q + B^q)\|_\infty$ can hold without $AB = 0$: for any $p, q > 0$, choose $c > 0$ with $c^{p+q} \ge 4$ and set $A = c \oplus A_0$, $B = 0 \oplus B_0$ with $\|A_0\|_\infty, \|B_0\|_\infty \le 1$ and $A_0 B_0 \neq 0$; then both sides have second-block norm at most $4 \le c^{p+q}$, so both operator norms equal $c^{p+q}$.
 \end{remark}
 
-\section{Multivariable \texorpdfstring{$k \ge 3$}{k >= 3} Factors: Sharp Dichotomy}
+\section{Multivariable \texorpdfstring{$k \ge 3$}{k >= 3} Factors: Positive Bounds and Product Obstructions}
 
-We now turn to Bourin's $k$-factor question \eqref{eq:q3-kfactor} for $k \ge 3$. Our results uncover a sharp structural dichotomy: the natural $k$-factor generalization via the Karcher mean and log-Euclidean mean holds universally for all $k, m, n$ and all $r \ge 1/k$ (Theorem~\ref{thm:karcher}), and Bourin's $k$-factor power inequality holds completely in $\M_2^+$ for all $k \ge 2$ and all unitarily invariant norms (Theorem~\ref{thm:2x2-kfactor}), yet the general commuting $k$-tuple product inequality fails dramatically for every $k \ge 3$ and $n \ge 2$ (Theorem~\ref{thm:k3-refutation}).
+We now study the $k$-factor regime ($k \ge 3$) for both Audenaert's commuting-tuple framework and Bourin's power question \eqref{eq:q3-kfactor}. The geometric-mean method extends cleanly to all $k, m, n$ via the Karcher and log-Euclidean means for all $r \ge 1/k$ (Theorem~\ref{thm:karcher}), and Bourin's $k$-factor power inequality \eqref{eq:q3-kfactor} holds on $\M_2^+$ for all $k \ge 2$ and all unitarily invariant norms (Theorem~\ref{thm:2x2-kfactor}). By contrast, Audenaert's general commuting-pairs product inequality \eqref{eq:audenaert-2015} fails for commuting $k$-tuples whenever $k \ge 3$ and $n \ge 2$ (Theorem~\ref{thm:k3-refutation}), showing that no proof of Bourin's $k$-factor power inequality for $n \ge 3, k \ge 3$ can proceed through general commuting $k$-tuples.
 
 \subsection{Universal Karcher and Log-Euclidean Chain (\texorpdfstring{$k \ge 2$}{k >= 2})}
 
-Recall that for $S_1, \dots, S_k \in \M_n^{++}$, the \emph{Karcher mean} $G(S_1, \dots, S_k) \in \M_n^{++}$ is the unique positive definite solution $X$ of the Karcher equation $\sum_{i=1}^k \log(X^{-1/2} S_i X^{-1/2}) = 0$ (equivalently the unique minimizer of $X \mapsto \sum_{i=1}^k \delta_2(X, S_i)^2$ for the Riemannian trace metric on $\M_n^{++}$); see \cite{LimPalfia2012,LawsonLim2013}. When $k = 2$, $G(S_1, S_2) = S_1 \sharp S_2$, and whenever $S_1, \dots, S_k$ commute pairwise, $G(S_1, \dots, S_k) = (\prod_{i=1}^k S_i)^{1/k}$. For general $S_1, \dots, S_k \in \M_n^+$, $G(S_1, \dots, S_k) := \lim_{\varepsilon \to 0^+} G(S_1 + \varepsilon I_n, \dots, S_k + \varepsilon I_n)$ exists by monotonicity.
+For $S_1, \dots, S_k \in \M_n^{++}$, the \emph{Karcher mean} (or least-squares mean) $G(S_1, \dots, S_k) \in \M_n^{++}$ is the unique positive definite solution $X$ of the Karcher equation $\sum_{i=1}^k \log(X^{-1/2} S_i X^{-1/2}) = 0$; see \cite{LawsonLim2011,LimPalfia2012}. When $k = 2$, $G(S_1, S_2) = S_1 \sharp S_2$, and whenever $S_1, \dots, S_k$ commute pairwise, $G(S_1, \dots, S_k) = (\prod_{i=1}^k S_i)^{1/k}$. Because $G$ is monotone in each argument on $(\M_n^{++})^k$ \cite{LawsonLim2011}, for any $S_1, \dots, S_k \in \M_n^+$ the family $G(S_1 + \varepsilon I_n, \dots, S_k + \varepsilon I_n)$ decreases monotonically in the Loewner order as $\varepsilon \downarrow 0$ and is bounded below by $0$, so the limit $G(S_1, \dots, S_k) := \lim_{\varepsilon \to 0^+} G(S_1 + \varepsilon I_n, \dots, S_k + \varepsilon I_n) \in \M_n^+$ exists and is continuous along the shift $S_i + \varepsilon I_n \to S_i$.
 
 \begin{theorem}[Universal Multivariable Karcher and Log-Euclidean Majorization]\label{thm:karcher}
 Let $k \ge 2$, $m \ge 1$, $n \ge 1$, and let $(A_{j,1}, \dots, A_{j,k}) \in (\M_n^+)^k$ ($j = 1, \dots, m$) be $m$ pairwise commuting $k$-tuples, meaning $A_{j,i} A_{j,\ell} = A_{j,\ell} A_{j,i}$ for all $j, i, \ell$. Set $S_i = \sum_{j=1}^m A_{j,i}$. Then for every real $r \ge 1/k$,
@@ -376,33 +396,33 @@ Assume first that $A_{j,i} \in \M_n^{++}$ for all $j, i$. By pairwise commutativ
 \[
   \Bigl(\prod_{i=1}^k A_{j,i}\Bigr)^{\!1/k} \;=\; G(A_{j,1}, \dots, A_{j,k}).
 \]
-Applying Bourin's subadditivity theorem \eqref{eq:bourin-thm11} with $Z_j = I_n$ and the nonnegative concave function $f(t) = t^{1/k}$ on $[0, \infty)$ gives
+Applying \eqref{eq:bourin-thm11} with $Z_j = I_n$ and the nonnegative concave function $f(t) = t^{1/k}$ on $[0, \infty)$ gives
 \[
   \Bigl(\sum_{j=1}^m \prod_{i=1}^k A_{j,i}\Bigr)^{\!1/k} \;\prec_w\; \sum_{j=1}^m G(A_{j,1}, \dots, A_{j,k}).
 \]
-By the joint concavity of the Karcher mean on $(\M_n^{++})^k$ \cite[Theorem~6.3]{LawsonLim2013} (see also \cite{LimPalfia2012}) together with its positive homogeneity of degree $1$,
+By joint concavity and positive homogeneity of degree $1$ of the Karcher mean on $(\M_n^{++})^k$ \cite[Section~5, Property~(1)]{LawsonLim2011} (see also \cite{LimPalfia2012}),
 \[
   \frac{1}{m}\sum_{j=1}^m G(A_{j,1}, \dots, A_{j,k}) \;\le\; G\Bigl(\frac{1}{m}\sum_{j=1}^m A_{j,1}, \dots, \frac{1}{m}\sum_{j=1}^m A_{j,k}\Bigr) \;=\; \frac{1}{m}\,G(S_1, \dots, S_k),
 \]
-so $\sum_{j=1}^m G(A_{j,1}, \dots, A_{j,k}) \le G(S_1, \dots, S_k)$ in the Loewner order, hence in weak majorization. By the Yamazaki and Bhatia-Karandikar log-majorization theorem \cite{Yamazaki2012,BhatiaKarandikar2012},
+so $\sum_{j=1}^m G(A_{j,1}, \dots, A_{j,k}) \le G(S_1, \dots, S_k)$ in the Loewner order, hence in weak majorization. Next, by the multivariable log-majorization theorem of Bhatia and Grover \cite[Theorem~1]{BhatiaGrover2012} (equivalently derived from Yamazaki's multivariable Ando-Hiai inequality \cite[Theorem~3.1]{Yamazaki2012} by applying it to $S_i^{1/p}$ and passing to $p \to \infty$ via the Lie-Trotter formula),
 \[
   G(S_1, \dots, S_k) \;\prec_{\log}\; \exp\Bigl(\frac{1}{k}\sum_{i=1}^k \log S_i\Bigr),
 \]
-and hence $G(S_1, \dots, S_k) \prec_w \exp(\frac{1}{k}\sum_{i=1}^k \log S_i)$ by Lemma~\ref{lem:wkmaj-convex}(i). Applying the convex nondecreasing function $t \mapsto t^{kr}$ ($kr \ge 1$) via Lemma~\ref{lem:wkmaj-convex}(ii) yields \eqref{eq:log-euclid-chain}. Passing to the limit $A_{j,i} + \varepsilon I_n \to A_{j,i}$ as $\varepsilon \to 0^+$ (which preserves commutativity) gives \eqref{eq:karcher-chain} for all $A_{j,i} \in \M_n^+$, and gives \eqref{eq:log-euclid-chain} whenever $S_1, \dots, S_k \in \M_n^{++}$.
+and hence $G(S_1, \dots, S_k) \prec_w \exp(\frac{1}{k}\sum_{i=1}^k \log S_i)$ by Lemma~\ref{lem:wkmaj-convex}(i). Applying the convex nondecreasing function $t \mapsto t^{kr}$ ($kr \ge 1$) via Lemma~\ref{lem:wkmaj-convex}(ii) yields \eqref{eq:log-euclid-chain}. For general $A_{j,i} \in \M_n^+$, replace $A_{j,i}$ by $A_{j,i} + \varepsilon I_n \in \M_n^{++}$ (preserving commutativity), giving $S_i + m\varepsilon I_n$; letting $\varepsilon \downarrow 0$ and using continuity of eigenvalues together with the monotone limit $G(S_1 + m\varepsilon I_n, \dots, S_k + m\varepsilon I_n) \downarrow G(S_1, \dots, S_k)$ yields \eqref{eq:karcher-chain}, and also \eqref{eq:log-euclid-chain} whenever $S_1, \dots, S_k \in \M_n^{++}$ (so $\log(S_i + m\varepsilon I_n) \to \log S_i$).
 
-For sharpness of $r_*(k) = 1/k$, when $A_{1,i} = A_\varepsilon$ and $A_{2,i} = B$ for all $i = 1, \dots, k$, we have $S_1 = \dots = S_k = A_\varepsilon + B$, so $G(S_1, \dots, S_k)^{kr} = \exp(r \sum_{i=1}^k \log S_i) = (A_\varepsilon + B)^{kr}$, and Theorem~\ref{thm:main1}(b) yields strict trace-norm failure for every $r \in (0, 1/k)$.
+For sharpness of $r_*(k) = 1/k$, when $A_{1,i} = A_\varepsilon$ and $A_{2,i} = B$ for all $i = 1, \dots, k$, we have $S_1 = \dots = S_k = A_\varepsilon + B \in \M_2^{++}$, so $G(S_1, \dots, S_k)^{kr} = \exp(r \sum_{i=1}^k \log S_i) = (A_\varepsilon + B)^{kr}$, and Theorem~\ref{thm:main1}(b) yields strict trace-norm failure for every $r \in (0, 1/k)$.
 \end{proof}
 
-\subsection{Complete Refutation of General Commuting \texorpdfstring{$k$}{k}-Tuple Products (\texorpdfstring{$k \ge 3$}{k >= 3})}
+\subsection{Obstruction to Extending Audenaert (2015) to Commuting \texorpdfstring{$k$}{k}-Tuples (\texorpdfstring{$k \ge 3$}{k >= 3})}
 
-In contrast to $k = 2$, where $S \sharp T \prec_{\log} |S^{1/2} T^{1/2}|$ bridges the geometric mean to the matrix product $ST$, for $k \ge 3$ the multivariable Golden-Thompson log-majorization $\exp(\sum_{i=1}^k \log S_i) \prec_{\log} |\prod_{i=1}^k S_i|$ fails in general. Remarkably, the direct product inequality for commuting $k$-tuples fails completely for every $k \ge 3$ and $n \ge 2$, with a crisp Schatten-$p$ phase transition and unbounded blowup in both $k$ and $n$.
-
-\begin{theorem}[Complete Refutation and Classification for Commuting $k$-Tuple Products]\label{thm:k3-refutation}
-Let $k \ge 3$ and $n \ge 2$. Consider the product inequality
+For $k = 2$, Ando-Hiai log-majorization $S \sharp T \prec_{\log} |S^{1/2} T^{1/2}|$ and Weyl's inequality bridge the geometric mean to the matrix product $ST$. One might ask whether Audenaert's commuting-pairs inequality \eqref{eq:audenaert-2015} extends to commuting $k$-tuples for $k \ge 3$:
 \begin{equation}\label{eq:ktuple-prod}
-  \Bigl\|\sum_{j=1}^m \prod_{i=1}^k A_{j,i}\Bigr\| \;\le\; \Bigl\|\prod_{i=1}^k \Bigl(\sum_{j=1}^m A_{j,i}\Bigr)\Bigr\|
+  \Bigl\|\sum_{j=1}^m \prod_{i=1}^k A_{j,i}\Bigr\| \;\le\; \Bigl\|\prod_{i=1}^k \Bigl(\sum_{j=1}^m A_{j,i}\Bigr)\Bigr\|.
 \end{equation}
-for $m$ pairwise commuting $k$-tuples $(A_{j,1}, \dots, A_{j,k})$ in $\M_n^+$.
+We show that \eqref{eq:ktuple-prod} fails for every $k \ge 3$ and $n \ge 2$, with an exact Schatten-$p$ threshold at $k = 3, m = 2$ and unbounded blowup in both $k$ and $n$. Notice that combining Theorem~\ref{thm:karcher} with Theorem~\ref{thm:k3-refutation}(i) also yields an explicit $2 \times 2$ witness to the known failure of the three-matrix Golden-Thompson log-majorization $\exp(\sum_{i=1}^3 \log S_i) \prec_{\log} |S_1 S_2 S_3|$ \cite{SutterBertaTomamichel2017} (if it held universally for $S_1, S_2, S_3 \in \M_2^{++}$, then Theorem~\ref{thm:karcher} at $r = 1$ would force \eqref{eq:ktuple-prod} for all commuting triples). Note that \eqref{eq:ktuple-prod} is our commuting-tuple generalization of \cite{Audenaert2015}, broader than Bourin's two-generator power inequality \eqref{eq:q3-kfactor}; refuting \eqref{eq:ktuple-prod} rules out proving \eqref{eq:q3-kfactor} via arbitrary commuting $k$-tuples without settling \eqref{eq:q3-kfactor} itself for $n \ge 3, k \ge 3$.
+
+\begin{theorem}[Refutation and Classification for Commuting \texorpdfstring{$k$}{k}-Tuple Products]\label{thm:k3-refutation}
+Let $k \ge 3$ and $n \ge 2$.
 \begin{enumerate}[label=\textup{(\roman*)}, leftmargin=2.2em]
   \item \textbf{Exact Scaled-Rotation Refutation (All $k \ge 3, n \ge 2$).} For every integer $m_0 \ge 2$, the two pairwise commuting triples in $\M_2^+$
   \begin{equation}\label{eq:k3-family}
@@ -423,17 +443,17 @@ for $m$ pairwise commuting $k$-tuples $(A_{j,1}, \dots, A_{j,k})$ in $\M_n^+$.
   \[
     \frac{\|L(m_0)\|_\infty}{\|P(m_0)\|_\infty} \;=\; \frac{2m_0}{\sqrt{2m_0^2 + 2m_0 + 1}} \;>\; 1 \qquad (\text{every } m_0 \ge 2),
   \]
-  approaching $\sqrt{2}$ as $m_0 \to \infty$. Padding with $A_i = 0$ and $B_i = I_2$ for $4 \le i \le k$, and embedding by direct sum $\oplus\, 0_{n-2}$ into $\M_n^+$, refutes \eqref{eq:ktuple-prod} in operator norm for every $k \ge 3$ and $n \ge 2$ (and strictly positive definite perturbations preserve the strict violation).
+  approaching $\sqrt{2}$ as $m_0 \to \infty$. Padding with $A_i = 0$ and $B_i = I_2$ for $4 \le i \le k$, and embedding by direct sum $\oplus\, 0_{n-2}$ into $\M_n^+$, refutes \eqref{eq:ktuple-prod} in operator norm for every $k \ge 3$ and $n \ge 2$ (and strictly positive definite perturbations preserve the strict violation in $\M_n^{++}$).
 
-  \item \textbf{Exact Schatten-$p$ Classification at $k = 3, m = 2$.} For $k = 3$ and $m = 2$, the Schatten $p$-norm inequality $\|A_1 A_2 A_3 + B_1 B_2 B_3\|_p \le \|(A_1 + B_1)(A_2 + B_2)(A_3 + B_3)\|_p$ holds for all $n \ge 1$ and all commuting triples in $\M_n^+$ \emph{if and only if} $p = 1$. Specifically, it holds for all $n \ge 1$ at $p = 1$, and fails in $\M_2^+$ (and hence in $\M_n^{++}$ for all $n \ge 2$) for every $p \in (1, \infty]$.
+  \item \textbf{Exact Schatten-$p$ Classification at $k = 3, m = 2$.} For $k = 3$ and $m = 2$, the Schatten $p$-norm inequality $\|A_1 A_2 A_3 + B_1 B_2 B_3\|_p \le \|(A_1 + B_1)(A_2 + B_2)(A_3 + B_3)\|_p$ holds for all $n \ge 1$ and all commuting triples in $\M_n^+$ \emph{if and only if} $p = 1$. Specifically, it holds for all $n \ge 1$ at $p = 1$, and fails in $\M_2^+$ (and in $\M_n^{++}$ for all $n \ge 2$) for every $p \in (1, \infty]$.
 
   \item \textbf{Exponential Blowup in $k = 3d$ and $k = 9$ Trace-Norm Failure.} Repeating the $m_0 = 5$ commuting triples \eqref{eq:k3-family} $d$ times yields $k = 3d$ commuting factors in $\M_2^+$ with $m = 2$ summands satisfying
   \[
     \frac{\|L_d\|_p}{\|P(5)^d\|_p} \;=\; 2^{-1/p}\Bigl(\frac{10}{\sqrt{61}}\Bigr)^{\!d} \;\xrightarrow{d \to \infty}\; \infty \qquad \text{for every } p \in [1, \infty].
   \]
-  In particular, at $d = 3$ ($k = 9$), even the trace norm fails strictly: $\|L_3\|_1 / \|P(5)^3\|_1 = 500 / 61^{3/2} = \sqrt{250000 / 226981} > 1.0494$ (and persists under strictly positive definite perturbation $\varepsilon = 1/1000$).
+  In particular, at $d = 3$ ($k = 9$), even the trace norm fails strictly: $\|L_3\|_1 / \|P(5)^3\|_1 = 500 / 61^{3/2} = \sqrt{250000 / 226981} > 1.0494$ (and persists under strictly positive definite perturbation $\varepsilon = 1/1000$). (Trace-norm validity for intermediate values $k \in \{4, \dots, 8\}$ is not addressed here.)
 
-  \item \textbf{Polynomial Blowup in Dimension $n = 2^r$ at Fixed $k = 3$.} Taking $r$-fold Kronecker products yields $m = 2^r$ pairwise commuting triples in $\M_{2^r}^+$ for which the violation ratio in \eqref{eq:ktuple-prod} grows polynomially in $n = 2^r$: at least $n^{\frac{1}{2}\log_2(100/61)} \approx n^{0.3566}$ in operator norm, and at least $n^{\log_2 \rho_p} \to \infty$ (with $\rho_p > 1$) in every Schatten $p$-norm with $p \in (1, \infty)$.
+  \item \textbf{Polynomial Blowup in Dimension $n = 2^r$ at Fixed $k = 3$.} Taking $r$-fold Kronecker products yields $m = 2^r$ pairwise commuting triples in $\M_{2^r}^+$ for which the violation ratio in \eqref{eq:ktuple-prod} grows polynomially in $n = 2^r$: at least $n^{\frac{1}{2}\log_2(100/61)} \approx n^{0.3566}$ in operator norm (and arbitrarily close to $n^{1/2}$ as $m_0 \to \infty$), and at least $n^{\log_2 \rho_p} \to \infty$ (with $\rho_p > 1$) in every Schatten $p$-norm with $p \in (1, \infty)$.
 \end{enumerate}
 \end{theorem}
 
@@ -451,7 +471,7 @@ Hence $P(m_0)^T P(m_0) = ((2m_0^2 + 2m_0)^2 + (2m_0^2)^2) I_2 = 4m_0^2(2m_0^2 + 
 \[
   4m_0^2 - (2m_0^2 + 2m_0 + 1) \;=\; 2m_0(m_0 - 1) - 1 \;\ge\; 3 \;>\; 0,
 \]
-whence $\|L(m_0)\|_\infty = 4m_0^2 > 2m_0\sqrt{2m_0^2 + 2m_0 + 1} = \|P(m_0)\|_\infty$. Padding with $A_i = 0$ and $B_i = I_2$ for $4 \le i \le k$ leaves both $L(m_0)$ and $P(m_0)$ unchanged while preserving pairwise commutativity and positive semidefiniteness; embedding by $\oplus\, 0_{n-2}$ lifts the witness to $\M_n^+$ for every $n \ge 2$. Adding $\varepsilon I_2$ to $A_1, A_2, A_3$ and $\varepsilon E_{22}$ to $B_1, B_3$ (and $\varepsilon I_2$ to $A_i$ for $i \ge 4$, $\varepsilon I_{n-2}$ on the complement) preserves commutativity and yields strictly positive definite matrices in $\M_n^{++}$ whose violation persists by continuity for small $\varepsilon > 0$.
+whence $\|L(m_0)\|_\infty = 4m_0^2 > 2m_0\sqrt{2m_0^2 + 2m_0 + 1} = \|P(m_0)\|_\infty$. Padding with $A_i = 0$ and $B_i = I_2$ for $4 \le i \le k$ leaves both $L(m_0)$ and $P(m_0)$ unchanged while preserving pairwise commutativity and positive semidefiniteness; embedding by $\oplus\, 0_{n-2}$ lifts the witness to $\M_n^+$ for every $n \ge 2$. Adding $\varepsilon I_2$ to $A_1, A_2, A_3$ and $\varepsilon E_{22}$ to $B_1, B_3$ (and $\varepsilon I_2$ to $A_i$ for $i \ge 4$, with $\oplus\,\varepsilon I_{n-2}$ on the complement) preserves commutativity and yields strictly positive definite matrices in $\M_n^{++}$ whose strict violation persists by continuity for all sufficiently small $\varepsilon > 0$.
 
 \medskip\noindent\textbf{Part (ii).} First let $p = 1$ and let $(A_1, A_2, A_3)$ and $(B_1, B_2, B_3)$ be arbitrary pairwise commuting triples in $\M_n^+$. Expanding $P = (A_1 + B_1)(A_2 + B_2)(A_3 + B_3)$ into eight words gives
 \[
@@ -466,7 +486,7 @@ where we used cyclic invariance of the trace on $A_1 B_2 A_3$ and $B_1 A_2 B_3$.
 \]
 where $|\Tr(P)| \le \|P\|_1$ holds for every $P \in \M_n$ via polar decomposition $P = U |P|$.
 
-Now fix any $p \in (1, \infty)$. (The case $p = \infty$ is already established in part (i).) For $\alpha \in (0, 1/4)$ and $b > 0$, consider the commuting PSD triples in $\M_2^+$:
+Now fix any $p \in (1, \infty)$. (The case $p = \infty$ is established in part (i).) For $\alpha \in (0, 1/4)$ and $b > 0$, consider the commuting PSD triples in $\M_2^+$:
 \begin{align*}
   A_1 &= \frac{1}{2}\begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}, &
   A_2 &= 0, &
@@ -492,7 +512,7 @@ Since $\alpha \in (0, 1/4)$, $1 - 2\alpha > 0$, so
   s_1(\alpha) = \frac{\sqrt{1 + 4\alpha^2} + 1 - 2\alpha}{2}, \qquad
   s_2(\alpha) = \frac{\sqrt{1 + 4\alpha^2} - 1 + 2\alpha}{2}.
 \]
-Using the elementary bound $\sqrt{1 + 4\alpha^2} \le 1 + 2\alpha^2$ (valid for all $\alpha \ge 0$), we obtain for every $\alpha \in (0, 1/4)$:
+Using $\sqrt{1 + 4\alpha^2} \le 1 + 2\alpha^2$ (valid for all $\alpha \ge 0$), we obtain for every $\alpha \in (0, 1/4)$:
 \[
   s_1(\alpha) \;\le\; 1 - \alpha + \alpha^2 \;\le\; 1 - \frac{3}{4}\alpha, \qquad
   s_2(\alpha) \;\le\; \alpha + \alpha^2 \;\le\; \frac{5}{4}\alpha.
@@ -505,9 +525,9 @@ Therefore,
 \[
   \|M(\alpha)\|_p^p \;=\; s_1(\alpha)^p + s_2(\alpha)^p \;\le\; 1 - \frac{3p}{2^{p+1}}\,\alpha + \Bigl(\frac{5}{4}\Bigr)^{\!p} \alpha^p \;<\; 1
 \]
-for every $\alpha$ satisfying $0 < \alpha < \min\bigl(\frac{1}{4},\; (3p \cdot 2^{p-1} / 5^p)^{1/(p-1)}\bigr)$. Fixing such an $\alpha$, continuity of the Schatten $p$-norm implies $\|P(b)\|_p / b^2 \to \|M(\alpha)\|_p < 1$ as $b \to \infty$, so $\|L(b)\|_p = b^2 > \|P(b)\|_p$ for all sufficiently large $b$. (At $p = 2, \alpha = 1/4$, $\|M(1/4)\|_2^2 = 3/4 < 1$ directly.)
+for every $\alpha$ satisfying $0 < \alpha < \min\bigl(\frac{1}{4},\; (3p \cdot 2^{p-1} / 5^p)^{1/(p-1)}\bigr)$. Fixing such an $\alpha$, continuity of $\|\cdot\|_p$ implies $\|P(b)\|_p / b^2 \to \|M(\alpha)\|_p < 1$ as $b \to \infty$, so $\|L(b)\|_p = b^2 > \|P(b)\|_p$ for all sufficiently large $b$. (At $p = 2, \alpha = 1/4$, $\|M(1/4)\|_2^2 = 3/4 < 1$ directly.) Fixing such $b$ and passing to $\M_n^{++}$ ($n \ge 2$) by replacing $(A_1, A_2, A_3)$ with $(A_1 + \varepsilon I_2, \varepsilon I_2, A_3 + \varepsilon I_2) \oplus \varepsilon I_{n-2}$ and $(B_1, B_2, B_3)$ with $(B_1 + \varepsilon E_{22}, B_2, B_3 + \varepsilon E_{22}) \oplus \varepsilon I_{n-2}$ preserves pairwise commutativity and positive definiteness; as $\varepsilon \downarrow 0$, both norms converge to $\|L(b)\|_p$ and $\|P(b)\|_p$, so the strict violation persists in $\M_n^{++}$ for all sufficiently small $\varepsilon > 0$.
 
-\medskip\noindent\textbf{Part (iii).} Take $m_0 = 5$ in \eqref{eq:k3-family}, so $L(5) = \diag(100, 0)$ and $P(5)^T P(5) = 6100\, I_2$. Repeating the triple $(A_1, A_2, A_3)$ $d$ times and the triple $(B_1, B_2, B_3)$ $d$ times produces two pairwise commuting $3d$-tuples in $\M_2^+$ with
+\medskip\noindent\textbf{Part (iii).} Take $m_0 = 5$ in \eqref{eq:k3-family}, so $L(5) = \diag(100, 0)$ and $P(5)^T P(5) = 6100\, I_2$. Repeating $(A_1, A_2, A_3)$ $d$ times and $(B_1, B_2, B_3)$ $d$ times produces two pairwise commuting $3d$-tuples in $\M_2^+$ with
 \[
   L_d = \diag(100^d, 0), \qquad (P(5)^d)^T P(5)^d = 6100^d\, I_2.
 \]
@@ -525,15 +545,15 @@ where $X_{0,i} = A_i$ and $X_{1,i} = B_i$. Each triple $(C_{\sigma,1}, C_{\sigma
   \sum_{\sigma \in \{0,1\}^r} C_{\sigma, 1} C_{\sigma, 2} C_{\sigma, 3} \;=\; L^{\otimes r}, \qquad
   \prod_{i=1}^3 \Bigl(\sum_{\sigma \in \{0,1\}^r} C_{\sigma, i}\Bigr) \;=\; \prod_{i=1}^3 (A_i + B_i)^{\otimes r} \;=\; P^{\otimes r}.
 \]
-Because Schatten $p$-norms are multiplicative under Kronecker products ($\|X^{\otimes r}\|_p = \|X\|_p^r$ for all $p \in [1, \infty]$), the ratio equals $\rho^r = n^{\log_2 \rho}$ where $n = 2^r$. Taking $m_0 = 5$ gives $\rho_\infty = 10/\sqrt{61}$ and ratio $n^{\frac{1}{2}\log_2(100/61)} \approx n^{0.3566}$ for $p = \infty$; taking the witness of part (ii) gives polynomial blowup $n^{\log_2 \rho_p} \to \infty$ for every $p \in (1, \infty)$.
+Because Schatten $p$-norms are multiplicative under Kronecker products ($\|X^{\otimes r}\|_p = \|X\|_p^r$ for all $p \in [1, \infty]$), the ratio equals $\rho^r = n^{\log_2 \rho}$ where $n = 2^r$. Taking $m_0 = 5$ gives $\rho_\infty = 10/\sqrt{61}$ and ratio $n^{\frac{1}{2}\log_2(100/61)} \approx n^{0.3566}$ for $p = \infty$ (with the exponent approaching $\frac{1}{2}\log_2 2 = \frac{1}{2}$ as $m_0 \to \infty$); taking the witness of part (ii) gives polynomial blowup $n^{\log_2 \rho_p} \to \infty$ for every $p \in (1, \infty)$.
 \end{proof}
 
 \subsection{Complete \texorpdfstring{$2 \times 2$}{2x2} Resolution of Bourin's \texorpdfstring{$k$}{k}-Factor Power Inequality}
 
-Whereas general commuting $k$-tuples fail for all $k \ge 3$ even in $\M_2^+$, Bourin's original two-generator power inequality \eqref{eq:q3-kfactor} holds in complete generality on $\M_2^+$ for all $k \ge 2$ and all unitarily invariant norms, and in trace norm on $\M_n^+$ for all $n \ge 1$ at $k = 3$.
+Whereas general commuting $k$-tuples fail for all $k \ge 3$ even in $\M_2^+$, Bourin's two-generator power inequality \eqref{eq:q3-kfactor} holds on $\M_2^+$ for all $k \ge 2$, all $p_i, q_i \ge 0$, and all unitarily invariant norms, and in trace norm on $\M_n^+$ for all $n \ge 1$ at $k = 3$.
 
-\begin{theorem}[Complete $2 \times 2$ Power Resolution and All-$n$ Trace Bound]\label{thm:2x2-kfactor}
-Let $k \ge 2$ and let $p_1, \dots, p_k, q_1, \dots, q_k > 0$ with $p = \sum_{i=1}^k p_i$ and $q = \sum_{i=1}^k q_i$.
+\begin{theorem}[$2 \times 2$ Power Resolution and All-$n$ Trace Bound]\label{thm:2x2-kfactor}
+Let $k \ge 2$, and let $p_1, \dots, p_k \ge 0$ and $q_1, \dots, q_k \ge 0$ with $p = \sum_{i=1}^k p_i$ and $q = \sum_{i=1}^k q_i$, adopting either zero-exponent convention $X^0 = P_{\ran(X)}$ or $X^0 = I_n$.
 \begin{enumerate}[label=\textup{(\roman*)}, leftmargin=2.2em]
   \item For all $A, B \in \M_2^+$ and every unitarily invariant norm $\|\cdot\|$ on $\M_2$,
   \begin{equation}\label{eq:2x2-kfactor}
@@ -544,11 +564,11 @@ Let $k \ge 2$ and let $p_1, \dots, p_k, q_1, \dots, q_k > 0$ with $p = \sum_{i=1
 \end{theorem}
 
 \begin{proof}
-Part (ii) is an immediate special case of Theorem~\ref{thm:k3-refutation}(ii) applied to the commuting triples $(A^{p_1}, A^{p_2}, A^{p_3})$ and $(B^{q_1}, B^{q_2}, B^{q_3})$.
+Part (ii) is a direct special case of Theorem~\ref{thm:k3-refutation}(ii) applied to the commuting triples $(A^{p_1}, A^{p_2}, A^{p_3})$ and $(B^{q_1}, B^{q_2}, B^{q_3})$.
 
 For part (i), choose a unitary $U \in \M_2$ such that $\tilde A := U^* A U = \diag(a_1, a_2)$ with $a_1 \ge a_2 \ge 0$, and write $\tilde B := U^* B U = \bigl(\begin{smallmatrix} \beta_{11} & \beta_{12} \\ \overline{\beta_{12}} & \beta_{22} \end{smallmatrix}\bigr) \in \M_2^+$. Expressing $\beta_{12} = \rho e^{i\theta}$ with $\rho \ge 0$ and conjugating both matrices by the diagonal unitary $D = \diag(1, e^{-i\theta})$ leaves $\hat A := D^* \tilde A D = \diag(a_1, a_2)$ unchanged while transforming $\tilde B$ into a real symmetric positive semidefinite matrix $\hat B = \bigl(\begin{smallmatrix} \beta_{11} & \rho \\ \rho & \beta_{22} \end{smallmatrix}\bigr)$ with $\rho \ge 0$.
 
-We claim that $\hat B^t$ is entrywise nonnegative for every $t > 0$. Write the real spectral decomposition of $\hat B$ with eigenvalues $b_1 \ge b_2 \ge 0$ and orthonormal eigenvectors $(\cos\phi, \sin\phi)^T$, $(-\sin\phi, \cos\phi)^T$. Then $\rho = \hat B_{12} = (b_1 - b_2)\cos\phi \sin\phi \ge 0$. If $b_1 = b_2$, then $\hat B = b_1 I_2$ and $\hat B^t = b_1^t I_2$ is trivially entrywise nonnegative. If $b_1 > b_2$, then $\cos\phi \sin\phi \ge 0$, and since $b_1^t > b_2^t \ge 0$ for every $t > 0$, the off-diagonal entry satisfies $(\hat B^t)_{12} = (b_1^t - b_2^t)\cos\phi \sin\phi \ge 0$, while the diagonal entries $(\hat B^t)_{11}, (\hat B^t)_{22} \ge 0$ by positive semidefiniteness.
+We claim that $\hat B^t$ is entrywise nonnegative for every $t \ge 0$. Write the real spectral decomposition of $\hat B$ with eigenvalues $b_1 \ge b_2 \ge 0$ and orthonormal eigenvectors $(\cos\phi, \sin\phi)^T$, $(-\sin\phi, \cos\phi)^T$. Then $\rho = \hat B_{12} = (b_1 - b_2)\cos\phi \sin\phi \ge 0$. If $b_1 = b_2$, then $\hat B = b_1 I_2$, so $\hat B^t$ is a nonnegative scalar multiple of $I_2$ for every $t \ge 0$ under either zero-exponent convention. If $b_1 > b_2$, then $\cos\phi \sin\phi \ge 0$; for $t > 0$ we have $b_1^t > b_2^t \ge 0$ so $(\hat B^t)_{12} = (b_1^t - b_2^t)\cos\phi \sin\phi \ge 0$, while for $t = 0$, $I_2$ is entrywise nonnegative and $P_{\ran(\hat B)}$ is either $I_2$ (if $b_2 > 0$) or the rank-one projection onto $(\cos\phi, \sin\phi)^T$ whose off-diagonal entry is $\cos\phi \sin\phi \ge 0$ (if $b_2 = 0$). Diagonal entries are nonnegative by positive semidefiniteness. Similarly $\hat A^t$ is diagonal and entrywise nonnegative for every $t \ge 0$.
 
 Thus, in this single unitary basis, all $2k$ matrices $\hat A^{p_i}$ and $\hat B^{q_i}$ ($i = 1, \dots, k$) are entrywise nonnegative. Setting $\hat L = \hat A^p + \hat B^q$ and $\hat P = \prod_{i=1}^k (\hat A^{p_i} + \hat B^{q_i})$, expanding $\hat P$ into $2^k$ products of entrywise nonnegative matrices yields the entrywise bound $0 \le \hat L_{rs} \le \hat P_{rs}$ for all $r, s \in \{1, 2\}$.
 \begin{itemize}[leftmargin=1.8em]
@@ -561,34 +581,38 @@ Thus, in this single unitary basis, all $2k$ matrices $\hat A^{p_i}$ and $\hat B
     \|\hat L\|_1 \;=\; \Tr(\hat L) \;=\; \hat L_{11} + \hat L_{22} \;\le\; \hat P_{11} + \hat P_{22} \;=\; \Tr(\hat P) \;\le\; \|\hat P\|_1.
   \]
 \end{itemize}
-Because a $2 \times 2$ matrix has only two singular values, the simultaneous bounds $s_1(\hat L) \le s_1(\hat P)$ and $s_1(\hat L) + s_2(\hat L) \le s_1(\hat P) + s_2(\hat P)$ are equivalent to weak majorization $\hat L \prec_w |\hat P|$. By Ky Fan's dominance theorem and unitary invariance, $\|A^p + B^q\| = \|\hat L\| \le \|\hat P\| = \|\prod_{i=1}^k (A^{p_i} + B^{q_i})\|$ for every unitarily invariant norm on $\M_2$.
+Because a $2 \times 2$ matrix has only two singular values, $s_1(\hat L) \le s_1(\hat P)$ and $s_1(\hat L) + s_2(\hat L) \le s_1(\hat P) + s_2(\hat P)$ are equivalent to weak majorization $\hat L \prec_w |\hat P|$. By Ky Fan's dominance theorem and unitary invariance, $\|A^p + B^q\| = \|\hat L\| \le \|\hat P\| = \|\prod_{i=1}^k (A^{p_i} + B^{q_i})\|$ for every unitarily invariant norm on $\M_2$.
 \end{proof}
 
-\begin{remark}[On Bourin's Typo and the Higher-Dimensional $k \ge 3$ Power Regime]\label{rem:bourin-typo}
-In \cite[Question~3]{Bourin2009}, Bourin wrote $p = \sum p_i$, $q = \sum q_i$ and then printed $\|A^p + B^p\| \le \|(A^{p_1}+B^{q_1})\cdots(A^{p_n}+B^{q_n})\|$. With $A^p + B^p$ literally on the left, taking $A = 0$, $B = 2 I$, $p = 2$, $q = 1$ gives $2^2 > 2^1$, confirming that $A^p + B^q$ as in \eqref{eq:q3-kfactor} was intended. For $n \ge 3$ and $k \ge 3$, Theorem~\ref{thm:k3-refutation} shows that no proof of the $k$-factor power inequality \eqref{eq:q3-kfactor} can factor through general commuting $k$-tuples (or through a three-matrix Golden-Thompson inequality on arbitrary positive definite matrices $S_1, S_2, S_3$). Whether the special two-generator power structure $S_i = A^{p_i} + B^{q_i}$ preserves \eqref{eq:q3-kfactor} for $n \ge 3, k \ge 3$ remains an intriguing structural question; our Theorem~\ref{thm:karcher} shows that the Karcher and log-Euclidean replacements hold unconditionally for all $n, k \ge 2$, and Theorem~\ref{thm:2x2-kfactor} settles all $k \ge 2$ on $\M_2^+$.
+\begin{remark}[On Bourin's Typo and the Open Higher-Dimensional \texorpdfstring{$k \ge 3$}{k >= 3} Power Case]\label{rem:bourin-typo}
+In \cite[Section~1, Question~3]{Bourin2009}, Bourin wrote $p = \sum p_i$, $q = \sum q_i$ and then printed $\|A^p + B^p\| \le \|(A^{p_1}+B^{q_1})\cdots(A^{p_n}+B^{q_n})\|$. With $A^p + B^p$ literally on the left, taking $A = 0$, $B = 2 I$, $p = 2$, $q = 1$ gives $2^2 > 2^1$. Two natural corrections exist: (a)~replacing the left-hand side by $A^p + B^q$ as in \eqref{eq:q3-kfactor}, or (b)~setting $q_i = p_i$ on the right-hand side ($\prod_{i=1}^k (A^{p_i} + B^{p_i})$), which is contained in (a) as a special case. For $n \ge 3$ and $k \ge 3$, Bourin's $k$-factor power inequality \eqref{eq:q3-kfactor} remains open in general; Theorem~\ref{thm:k3-refutation} shows that no proof can factor through arbitrary commuting $k$-tuples, while Theorem~\ref{thm:karcher} provides the unconditional Karcher and log-Euclidean upper bounds and Theorem~\ref{thm:2x2-kfactor} settles all $k \ge 2$ on $\M_2^+$.
 \end{remark}
 
-\section{Complete Resolution of Bourin's Questions~1 and~2}
+\section{Conditional Classifications for Bourin's Questions~1 and~2}\label{sec:q1q2}
 
-We now turn to Questions~1 and~2 of \cite[Section~1]{Bourin2009}, which ask whether the matrix subadditivity inequality $\|f(\Phi(M))\| \le \|\Phi(f(M))\|$ extends from expansive congruences and sums \eqref{eq:bourin-thm11} to abstract positive linear maps $\Phi: \M_n \to \M_k$ governed by their action on the non-expansive cone $\mathcal{F}_m = \{X \in \M_m^+ : X \le I_m\}$ or the expansive cone $\mathcal{E}_m = \{X \in \M_m^+ : X \ge I_m\}$.
+We now analyze Questions~1 and~2 of \cite[Section~1]{Bourin2009}, which ask when a positive linear map $\Phi: \M_n \to \M_k$ satisfies \eqref{eq:q1-q2-ineq} under conditions formulated in terms of the non-expansive cone $\mathcal{F}_m = \{X \in \M_m^+ : X \le I_m\}$ or the expansive cone $\mathcal{E}_m = \{X \in \M_m^+ : X \ge I_m\}$. Because Bourin's statements of Questions~1 and~2 leave the exact domain of $\Phi^{-1}$ and the cone condition on the lifting $l$ open to more than one formal reading, we state our classifications explicitly under each natural reading.
 
-\subsection{Complete If-and-Only-If Classification of Bourin Question~1}
+\subsection{Bourin Question~1 under Positive-Cone and Full-Algebra Readings}
 
-Since Bourin's motivating example $\Phi\bigl(\begin{smallmatrix} S & X \\ Y & T \end{smallmatrix}\bigr) = S + T$ maps $\M_{2k}$ into $\M_k$ with nontrivial kernel, the condition $\Phi^{-1}(\mathcal{F}_k) \subset \mathcal{F}_n$ in Question~1 is understood on the positive cone:
-\begin{equation}\label{eq:q1-poscone}
-  \forall\, M \in \M_n^+: \quad \Phi(M) \in \mathcal{F}_k \;\Longrightarrow\; M \in \mathcal{F}_n.
-\end{equation}
-We also analyze the strictly stronger full-algebra reading $\{X \in \M_n : \Phi(X) \in \mathcal{F}_k\} \subset \mathcal{F}_n$ in Remark~\ref{rem:q1-full}.
+Because $\mathcal{F}_n \subset \M_n^+$ and $\mathcal{F}_k \subset \M_k^+$, the condition $\Phi^{-1}(\mathcal{F}_k) \subset \mathcal{F}_n$ for a positive linear map $\Phi: \M_n \to \M_k$ admits two natural formal readings:
+\begin{enumerate}[label=\textup{(R\arabic*)}, leftmargin=2.6em]
+  \item \textbf{Positive-cone reading:} $\Phi|_{\M_n^+}^{-1}(\mathcal{F}_k) \subset \mathcal{F}_n$, i.e.,
+  \begin{equation}\label{eq:q1-poscone}
+    \forall\, M \in \M_n^+: \quad \Phi(M) \in \mathcal{F}_k \;\Longrightarrow\; M \in \mathcal{F}_n.
+  \end{equation}
+  \item \textbf{Full-algebra preimage reading:} $\{X \in \M_n : \Phi(X) \in \mathcal{F}_k\} \subset \mathcal{F}_n$.
+\end{enumerate}
+Observe that Bourin's congruence maps $\Phi(X) = Z^* X Z$ with $Z^* Z \ge I_n$ satisfy both (R1) and (R2), and the block-diagonal sum map $X_1 \oplus \dots \oplus X_m \mapsto \sum_{i=1}^m Z_i^* X_i Z_i$ of \eqref{eq:bourin-thm11} satisfies (R1) on block-diagonal positive matrices. By contrast, extending $\Phi\bigl(\begin{smallmatrix} S & X \\ Y & T \end{smallmatrix}\bigr) = S + T$ to all of $\M_{2k}^+$ ($k \ge 2$) violates even (R1): for $v = e_1 \oplus e_2 \in \C^2 \oplus \C^2$ and $M = v v^* \in \M_4^+$, we have $\Phi(M) = E_{11} + E_{22} = I_2 \in \mathcal{F}_2$ while $\|M\|_\infty = \|v\|_2^2 = 2 > 1$, so $M \notin \mathcal{F}_4$. Thus Theorem~\ref{thm:q1} and Remark~\ref{rem:q1-full} should be read as complete classifications conditional on the explicit readings (R1) and (R2).
 
-\begin{theorem}[Complete Classification of Bourin Question~1]\label{thm:q1}
-Let $n, k \ge 1$, and let $\|\cdot\|$ be a unitarily invariant norm on $\M_k$. The implication
+\begin{theorem}[Classification of Bourin Question~1 under the Positive-Cone Reading]\label{thm:q1}
+Let $n, k \ge 1$, and let $\|\cdot\|$ be a unitarily invariant norm on $\M_k$. Under reading \textup{(R1)}, the implication
 \begin{equation}\label{eq:q1-implication}
   \begin{aligned}
     &\Bigl(\Phi: \M_n \to \M_k \text{ positive linear satisfying \eqref{eq:q1-poscone}}\Bigr) \\
     &\qquad\Longrightarrow\;\Bigl(\|f(\Phi(M))\| \le \|\Phi(f(M))\|\;\; \forall\, M \in \M_n^+,\; \forall\text{ concave } f: [0,\infty) \to [0,\infty)\Bigr)
   \end{aligned}
 \end{equation}
-holds \emph{if and only if} $\|\cdot\|$ is a positive scalar multiple of the operator norm $\|\cdot\|_\infty$ (which is automatic when $k = 1$, and excludes every other unitarily invariant norm when $k \ge 2$).
+holds \emph{if and only if} $\|\cdot\|$ is a positive scalar multiple of the operator norm $\|\cdot\|_\infty$ (automatic when $k = 1$, and excluding every other unitarily invariant norm when $k \ge 2$).
 \end{theorem}
 
 \begin{proof}
@@ -601,7 +625,7 @@ Indeed, if \eqref{eq:q1-equiv} holds and $\Phi(X) \le I_k$, then $\|X\|_\infty \
 \medskip\noindent\textbf{Sufficiency ($\|\cdot\| = c\,\|\cdot\|_\infty$).} By scaling, take $\|\cdot\| = \|\cdot\|_\infty$. Let $\Phi: \M_n \to \M_k$ satisfy \eqref{eq:q1-equiv}, $M \in \M_n^+$, and $f: [0,\infty) \to [0,\infty)$ be concave (hence nondecreasing on $[0,\infty)$). Set $s := \|\Phi(M)\|_\infty \ge 0$.
 \begin{itemize}[leftmargin=1.8em]
   \item If $s = 0$, then $M = 0$ by \eqref{eq:q1-equiv}, so $\|f(\Phi(0))\|_\infty = f(0) \le f(0)\|\Phi(I_n)\|_\infty = \|\Phi(f(0))\|_\infty$, since $\|\Phi(I_n)\|_\infty \ge \|I_n\|_\infty = 1$.
-  \item If $s > 0$, concavity and nonnegativity of $f$ yield $f(x) \ge (1 - \frac{x}{s}) f(0) + \frac{x}{s} f(s) \ge \frac{f(s)}{s} x$ on $[0, s]$, while monotonicity gives $f(x) \ge f(s) = \frac{f(s)}{s} s$ on $[s, \infty)$. Thus $f(x) \ge \frac{f(s)}{s}\min(x, s)$ for all $x \ge 0$, hence in the Loewner order $f(M) \ge \frac{f(s)}{s}\min(M, s I_n)$ (defined via functional calculus). By positivity of $\Phi$,
+  \item If $s > 0$, concavity and nonnegativity of $f$ yield $f(x) \ge (1 - \frac{x}{s}) f(0) + \frac{x}{s} f(s) \ge \frac{f(s)}{s} x$ on $[0, s]$, while monotonicity gives $f(x) \ge f(s) = \frac{f(s)}{s} s$ on $[s, \infty)$. Thus $f(x) \ge \frac{f(s)}{s}\min(x, s)$ for all $x \ge 0$, hence in the Loewner order $f(M) \ge \frac{f(s)}{s}\min(M, s I_n)$. By positivity of $\Phi$,
   \[
     \Phi(f(M)) \;\ge\; \frac{f(s)}{s}\,\Phi\bigl(\min(M, s I_n)\bigr), \qquad
     \|\Phi(f(M))\|_\infty \;\ge\; \frac{f(s)}{s}\,\bigl\|\Phi\bigl(\min(M, s I_n)\bigr)\bigr\|_\infty.
@@ -612,78 +636,94 @@ Indeed, if \eqref{eq:q1-equiv} holds and $\Phi(X) \le I_k$, then $\|X\|_\infty \
   \]
 \end{itemize}
 
-\medskip\noindent\textbf{Necessity (Refutation for Every Non-$\|\cdot\|_\infty$ Norm when $k \ge 2$).} Let $k \ge 2$ and let $\|\cdot\|$ be a unitarily invariant norm on $\M_k$ with symmetric gauge function $\Psi: \R^k \to [0, \infty)$, normalized without loss of generality so that $\Psi(1, 0, \dots, 0) = 1$. Suppose $\|\cdot\| \neq \|\cdot\|_\infty$. We claim that $\Psi(1, 1, \dots, 1) > 1$: indeed, if $\Psi(1, 1, \dots, 1) = 1$, then for every $x \in \R_{\ge 0}^k$ with $m = \max_i x_i$, monotonicity of $\Psi$ would give $m = \Psi(m, 0, \dots, 0) \le \Psi(x) \le \Psi(m, \dots, m) = m$, forcing $\|\cdot\| = \|\cdot\|_\infty$.
+\medskip\noindent\textbf{Necessity (Every Non-$\|\cdot\|_\infty$ Norm when $k \ge 2$).} Let $k \ge 2$ and let $\|\cdot\|$ be a unitarily invariant norm on $\M_k$ with symmetric gauge function $\Psi: \R^k \to [0, \infty)$, normalized so that $\Psi(1, 0, \dots, 0) = 1$. Suppose $\|\cdot\| \neq \|\cdot\|_\infty$. Then $\Psi(1, 1, \dots, 1) > 1$: otherwise, for every $x \in \R_{\ge 0}^k$ with $m = \max_i x_i$, monotonicity of $\Psi$ would give $m = \Psi(m, 0, \dots, 0) \le \Psi(x) \le \Psi(m, \dots, m) = m$, forcing $\|\cdot\| = \|\cdot\|_\infty$.
 
 For any $\varepsilon \in (0, 1)$, define the completely positive linear map $\Phi_\varepsilon: \M_n \to \M_k$ by
 \begin{equation}\label{eq:q1-cp-map}
   \Phi_\varepsilon(X) \;:=\; \Tr(X)\,\diag(1, \varepsilon, \dots, \varepsilon)
   \;=\; \sum_{j=1}^n \bigl(e_1 e_j^*\bigr) X \bigl(e_1 e_j^*\bigr)^* + \varepsilon \sum_{i=2}^k \sum_{j=1}^n \bigl(e_i e_j^*\bigr) X \bigl(e_i e_j^*\bigr)^*.
 \end{equation}
-For every $X \in \M_n^+$, $\|\Phi_\varepsilon(X)\|_\infty = \Tr(X) \ge \|X\|_\infty$, so $\Phi_\varepsilon$ satisfies \eqref{eq:q1-equiv} and hence \eqref{eq:q1-poscone}. (When $n = k \ge 2$, the Loewner-expansive completely positive map $\widetilde{\Phi}_\varepsilon(X) := X + \varepsilon X_{11}(E_{22} + \dots + E_{kk}) \ge X$ yields the identical outputs on $M = \varepsilon^{-1} E_{11}$ and $M = E_{11}$ below.)
+For every $X \in \M_n^+$, $\|\Phi_\varepsilon(X)\|_\infty = \Tr(X) \ge \|X\|_\infty$, so $\Phi_\varepsilon$ satisfies \eqref{eq:q1-equiv} and hence \eqref{eq:q1-poscone}. (When $n = k \ge 2$, the Loewner-expansive completely positive map $\widetilde{\Phi}_\varepsilon(X) := X + \varepsilon X_{11}(E_{22} + \dots + E_{kk}) \ge X$ produces identical outputs on $M = \varepsilon^{-1} E_{11}$ and $M = E_{11}$.)
 
-Now take the nonnegative concave function $f_1(x) = \min(x, 1)$ on $[0, \infty)$ and $M = \varepsilon^{-1} E_{11} \in \M_n^+$. Then $\Phi_\varepsilon(M) = \diag(\varepsilon^{-1}, 1, \dots, 1)$ and $f_1(M) = E_{11}$, so
-\[
-  f_1(\Phi_\varepsilon(M)) \;=\; I_k, \qquad \Phi_\varepsilon(f_1(M)) \;=\; \diag(1, \varepsilon, \dots, \varepsilon).
-\]
-By the triangle inequality for $\Psi$,
+Taking $f_1(x) = \min(x, 1)$ and $M = \varepsilon^{-1} E_{11} \in \M_n^+$ gives $\Phi_\varepsilon(M) = \diag(\varepsilon^{-1}, 1, \dots, 1)$ and $f_1(M) = E_{11}$, so $f_1(\Phi_\varepsilon(M)) = I_k$ and $\Phi_\varepsilon(f_1(M)) = \diag(1, \varepsilon, \dots, \varepsilon)$. By the triangle inequality for $\Psi$,
 \[
   \|\Phi_\varepsilon(f_1(M))\| \;=\; \Psi(1, \varepsilon, \dots, \varepsilon) \;\le\; \Psi(1, 0, \dots, 0) + \varepsilon\,\Psi(0, 1, \dots, 1) \;\le\; 1 + \varepsilon\,\Psi(1, \dots, 1).
 \]
-Choosing any $\varepsilon \in \bigl(0,\; (\Psi(1, \dots, 1) - 1) / \Psi(1, \dots, 1)\bigr)$ yields
-\[
-  \|\Phi_\varepsilon(f_1(M))\| \;<\; \Psi(1, 1, \dots, 1) \;=\; \|f_1(\Phi_\varepsilon(M))\|,
-\]
-refuting \eqref{eq:q1-implication}. Moreover, for $f(x) = \sqrt{x}$ at $M = E_{11}$ and $\varepsilon = 1/4$, one obtains $f(\Phi_{1/4}(E_{11})) = \diag(1, \frac{1}{2}, \dots, \frac{1}{2})$ and $\Phi_{1/4}(f(E_{11})) = \diag(1, \frac{1}{4}, \dots, \frac{1}{4})$, giving exact rational violations in trace norm ($1 + \frac{k-1}{2} > 1 + \frac{k-1}{4}$) and Hilbert-Schmidt norm squared ($1 + \frac{k-1}{4} > 1 + \frac{k-1}{16}$) for every $k \ge 2$, while $f_1(x) = \min(x, 1)$ at $M = 4 E_{11}$ yields a trace-norm ratio $k / (1 + \frac{k-1}{4})$ (and Schatten-$p$ ratio $\to k^{1/p}$ as $\varepsilon \to 0^+$).
+Choosing any $\varepsilon \in \bigl(0,\; (\Psi(1, \dots, 1) - 1) / \Psi(1, \dots, 1)\bigr)$ yields $\|\Phi_\varepsilon(f_1(M))\| < \Psi(1, \dots, 1) = \|f_1(\Phi_\varepsilon(M))\|$. Moreover, at $f(x) = \sqrt{x}$, $M = E_{11}$, and $\varepsilon = 1/4$, one obtains exact rational violations in trace norm ($1 + \frac{k-1}{2} > 1 + \frac{k-1}{4}$) and Hilbert-Schmidt norm squared ($1 + \frac{k-1}{4} > 1 + \frac{k-1}{16}$) for every $k \ge 2$, while $f_1(x) = \min(x, 1)$ at $M = 4 E_{11}$ gives trace-norm ratio $k / (1 + \frac{k-1}{4})$ (and Schatten-$p$ ratio $\to k^{1/p}$ as $\varepsilon \to 0^+$).
 \end{proof}
 
-\begin{remark}[Full-Algebra Preimage Reading of Question~1]\label{rem:q1-full}
-If one interprets $\Phi^{-1}(\mathcal{F}_k) \subset \mathcal{F}_n$ literally over the full matrix algebra $\M_n$ (rather than on $\M_n^+$), i.e., $\{X \in \M_n : \Phi(X) \in \mathcal{F}_k\} \subset \mathcal{F}_n$, then:
+\begin{remark}[Full-Algebra Preimage Reading \textup{(R2)} of Question~1]\label{rem:q1-full}
+Under the full-algebra preimage reading $\{X \in \M_n : \Phi(X) \in \mathcal{F}_k\} \subset \mathcal{F}_n$, the behavior depends on the relative sizes of $n$ and $k$:
 \begin{enumerate}[label=\textup{(\roman*)}, leftmargin=2.2em]
-  \item For $k > n \ge 1$, the completely positive map $\widehat{\Phi}_\varepsilon(X) := X \oplus \varepsilon X_{11} I_{k-n}$ satisfies $\{X \in \M_n : \widehat{\Phi}_\varepsilon(X) \in \mathcal{F}_k\} \subset \mathcal{F}_n$ (since $X \oplus \varepsilon X_{11} I_{k-n} \in \mathcal{F}_k$ forces $X \in \mathcal{F}_n$ directly). Given any normalized symmetric gauge function $\Psi \neq \|\cdot\|_\infty$ on $\R^k$, set $a_j := \Psi(1, \dots, 1, 0, \dots, 0)$ ($j$ ones), so $1 = a_1 \le \dots \le a_k$ and $a_1 < a_k$. Let $j_* := \max\{j \in \{1, \dots, k-1\} : a_j < a_k\}$ and $r := \min(j_*, n) \in \{1, \dots, n\}$; then $a_r \le a_{j_*} < a_k$ while $r + (k - n) > j_*$ (since $k - n \ge 1$), so $a_{r + k - n} = a_k$. Taking $P_r = E_{11} + \dots + E_{rr} \in \M_n^+$, $M = \varepsilon^{-1} P_r$, and $f_1(x) = \min(x, 1)$ gives $f_1(\widehat{\Phi}_\varepsilon(M)) = P_r \oplus I_{k-n}$ (norm $a_{r+k-n} = a_k$) versus $\widehat{\Phi}_\varepsilon(f_1(M)) = P_r \oplus \varepsilon I_{k-n}$ (norm at most $a_r + \varepsilon a_k < a_k$ for small $\varepsilon > 0$), refuting every unitarily invariant norm other than scalar multiples of $\|\cdot\|_\infty$.
-  \item For $k < n$, no linear map $\Phi: \M_n \to \M_k$ is injective, so $\kerop(\Phi)$ contains a nonzero element $X \notin \mathcal{F}_n$ with $\Phi(X) = 0 \in \mathcal{F}_k$; the hypothesis is vacuous.
-  \item For $k = n$, the full-algebra condition forces $\Phi$ to be injective (hence bijective) with positive inverse $\Phi^{-1}$. In particular $\Phi(I_n) \in \M_n^{++}$, and the rescaled map $\Psi(X) := \Phi(I_n)^{-1/2}\Phi(X)\Phi(I_n)^{-1/2}$ is a unital order automorphism of $\M_n$. By Kadison's theorem \cite{Kadison1951}, $\Psi(X) = U^* X U$ or $\Psi(X) = U^* X^T U$ for a unitary $U \in \M_n$, whence $\Phi(X) = Z^* X Z$ or $\Phi(X) = Z^* X^T Z$ with $Z = U \Phi(I_n)^{1/2}$. The condition $\Phi^{-1}(\mathcal{F}_n) \subset \mathcal{F}_n$ then forces $Z^* Z \ge I_n$, in which case Bourin's Theorem~1.1a \eqref{eq:bourin-thm11} does hold for all unitarily invariant norms.
+  \item For $k > n \ge 1$, the completely positive map $\widehat{\Phi}_\varepsilon(X) := X \oplus \varepsilon X_{11} I_{k-n}$ satisfies $\{X \in \M_n : \widehat{\Phi}_\varepsilon(X) \in \mathcal{F}_k\} \subset \mathcal{F}_n$. Given any normalized symmetric gauge function $\Psi \neq \|\cdot\|_\infty$ on $\R^k$, set $a_j := \Psi(1, \dots, 1, 0, \dots, 0)$ ($j$ ones), so $1 = a_1 \le \dots \le a_k$ and $a_1 < a_k$. Let $j_* := \max\{j \in \{1, \dots, k-1\} : a_j < a_k\}$ and $r := \min(j_*, n) \in \{1, \dots, n\}$; then $a_r \le a_{j_*} < a_k$ while $r + (k - n) > j_*$ (since $k - n \ge 1$), so $a_{r + k - n} = a_k$. Taking $P_r = E_{11} + \dots + E_{rr} \in \M_n^+$, $M = \varepsilon^{-1} P_r$, and $f_1(x) = \min(x, 1)$ gives $f_1(\widehat{\Phi}_\varepsilon(M)) = P_r \oplus I_{k-n}$ (norm $a_k$) versus $\widehat{\Phi}_\varepsilon(f_1(M)) = P_r \oplus \varepsilon I_{k-n}$ (norm at most $a_r + \varepsilon a_k < a_k$ for small $\varepsilon > 0$), refuting every unitarily invariant norm other than scalar multiples of $\|\cdot\|_\infty$.
+  \item For $k < n$, no linear map $\Phi: \M_n \to \M_k$ is injective, so $\kerop(\Phi)$ contains a nonzero $X \notin \mathcal{F}_n$ with $\Phi(X) = 0 \in \mathcal{F}_k$; the hypothesis is never satisfied, so the implication holds vacuously.
+  \item For $k = n$, the full-algebra condition forces $\Phi$ to be injective (hence bijective). Moreover, $\Phi^{-1}$ is positive: if $\Phi(X) \in \M_n^+$, scaling by $c > 0$ gives $\Phi(c X) \in \mathcal{F}_n \implies c X \in \mathcal{F}_n \implies X \in \M_n^+$. Because $\Phi$ is a linear order automorphism of $\M_n$, it maps the open interior $\M_n^{++}$ onto itself, so $\Phi(I_n) \in \M_n^{++}$ and $\Psi(X) := \Phi(I_n)^{-1/2}\Phi(X)\Phi(I_n)^{-1/2}$ is a unital order automorphism of $\M_n$. By Kadison's theorem \cite{Kadison1951}, $\Psi(X) = U^* X U$ or $\Psi(X) = U^* X^T U$ for a unitary $U \in \M_n$, whence $\Phi(X) = Z^* X Z$ or $\Phi(X) = Z^* X^T Z$ with $Z = U \Phi(I_n)^{1/2}$. The condition $\Phi^{-1}(\mathcal{F}_n) \subset \mathcal{F}_n$ then forces $Z Z^* \ge I_n \iff Z^* Z \ge I_n$, in which case Bourin's Theorem~1.1a \eqref{eq:bourin-thm11} holds for all unitarily invariant norms.
 \end{enumerate}
+In summary, under reading \textup{(R2)}, \eqref{eq:q1-q2-ineq} holds for all unitarily invariant norms if and only if $k \le n$, and for $k > n$ if and only if $\|\cdot\|$ is a positive scalar multiple of $\|\cdot\|_\infty$.
 \end{remark}
 
-\subsection{Complete Refutation of Bourin Question~2}
+\subsection{Bourin Question~2 across Literal, Expansive-Lifting, and Contractive-Lifting Readings}\label{sec:q2}
 
-\begin{theorem}[Complete Refutation of Bourin Question~2]\label{thm:q2}
-For every dimension $n = k \ge 1$ and every unitarily invariant norm $\|\cdot\|$ on $\M_n$ (including the operator norm $\|\cdot\|_\infty$), Bourin's Question~2 has a negative answer under both its literal hypothesis $\Phi \circ l(\mathcal{E}_k) \subset \mathcal{E}_k$ and its intended lifting-expansivity hypothesis $l(\mathcal{E}_k \cap \Phi(\M_n)) \subset \mathcal{E}_n$. Moreover, even under the reversed contractive-lifting hypothesis $l(\mathcal{F}_k \cap \Phi(\M_n)) \subset \mathcal{F}_n$ with a positive linear lifting $l$, inequality \eqref{eq:q1-q2-ineq} still fails for all $k > n \ge 1$ and every unitarily invariant norm other than scalar multiples of $\|\cdot\|_\infty$.
+In Question~2, Bourin considers a lifting $l: \Phi(\M_n) \to \M_n$ ($\Phi \circ l = \id_{\Phi(\M_n)}$) and writes $\Phi \circ l(\mathcal{E}_k) \subset \mathcal{E}_k$. Because $\Phi \circ l = \id_{\Phi(\M_n)}$ makes the literal condition tautological wherever $\mathcal{E}_k \subset \Phi(\M_n)$, and because an expansive lifting $l(\mathcal{E}_k \cap \Phi(\M_n)) \subset \mathcal{E}_n$ forces $\Phi$ to act contractively, the reading genuinely compatible with Bourin's congruence theorem $\Phi(X) = Z^* X Z$ ($Z^* Z \ge I_n$, whose inverse lifting $l(Y) = Z^{-*} Y Z^{-1}$ maps $\mathcal{F}_n$ into $\mathcal{F}_n$) is the \emph{contractive-lifting reading}:
+\begin{equation}\label{eq:q2-contractive-lift}
+  l \text{ is a positive linear lifting of } \Phi \neq 0 \quad\text{with}\quad l\bigl(\mathcal{F}_k \cap \Phi(\M_n)\bigr) \subset \mathcal{F}_n.
+\end{equation}
+The following theorem resolves all three readings across all dimensions $(n, k)$ and norms.
+
+\begin{theorem}[Classification of Bourin Question~2 across Three Readings]\label{thm:q2}
+Let $n, k \ge 1$, and let $\|\cdot\|$ be a unitarily invariant norm on $\M_k$.
+\begin{enumerate}[label=\textup{(\roman*)}, leftmargin=2.2em]
+  \item \textbf{Literal and expansive-lifting readings.} For every $n, k \ge 1$ and every unitarily invariant norm $\|\cdot\|$ on $\M_k$ (including $\|\cdot\|_\infty$), inequality \eqref{eq:q1-q2-ineq} fails under both $\Phi \circ l(\mathcal{E}_k \cap \Phi(\M_n)) \subset \mathcal{E}_k$ and $l(\mathcal{E}_k \cap \Phi(\M_n)) \subset \mathcal{E}_n$.
+  \item \textbf{Contractive-lifting reading \eqref{eq:q2-contractive-lift} (general nonzero positive $\Phi$).}
+  \begin{itemize}[leftmargin=1.4em]
+    \item If $n \ge 2$ and $k \ge 1$, then \eqref{eq:q1-q2-ineq} fails for \emph{every} unitarily invariant norm on $\M_k$, including $\|\cdot\|_\infty$.
+    \item If $n = 1$ and $k \ge 1$, then \eqref{eq:q1-q2-ineq} holds universally under \eqref{eq:q2-contractive-lift} if and only if $\|\cdot\|$ is a positive scalar multiple of $\|\cdot\|_\infty$.
+  \end{itemize}
+  \item \textbf{Contractive-lifting reading \eqref{eq:q2-contractive-lift} restricted to surjective $\Phi$ ($\Phi(\M_n) = \M_k$).}
+  \begin{itemize}[leftmargin=1.4em]
+    \item If $k = n$, then \eqref{eq:q1-q2-ineq} holds for all unitarily invariant norms.
+    \item If $n \ge 2k$, then \eqref{eq:q1-q2-ineq} fails for every unitarily invariant norm on $\M_k$, including $\|\cdot\|_\infty$.
+    \item If $k > n$, no surjective linear map $\Phi: \M_n \to \M_k$ exists.
+  \end{itemize}
+\end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Fix any $n = k \ge 1$ and define the bijective completely positive map $\Phi: \M_n \to \M_n$ by $\Phi(M) = \frac{1}{2} M$, with positive linear lifting $l: \M_n \to \M_n$ given by $l(Y) = 2Y$. Then $\Phi \circ l = \id_{\M_n}$, so $\Phi \circ l(\mathcal{E}_n) = \mathcal{E}_n \subset \mathcal{E}_n$ holds tautologically, and for every $Y \in \mathcal{E}_n$ ($Y \ge I_n$) we have $l(Y) = 2Y \ge 2I_n \ge I_n$, so $l(\mathcal{E}_n) \subset \mathcal{E}_n$ holds as well. Yet for $M = 2I_n \in \M_n^+$ and the nonnegative concave function $f(x) = \sqrt{x}$,
-\[
-  f(\Phi(2 I_n)) \;=\; f(I_n) \;=\; I_n, \qquad
-  \Phi(f(2 I_n)) \;=\; \frac{\sqrt{2}}{2}\, I_n \;=\; \frac{1}{\sqrt{2}}\, I_n,
-\]
-so $\|f(\Phi(2 I_n))\| = \|I_n\| > \frac{1}{\sqrt{2}}\|I_n\| = \|\Phi(f(2 I_n))\|$ for every unitarily invariant norm $\|\cdot\|$ on $\M_n$ (including $\|\cdot\|_\infty$).
+\textbf{Part (i).} For $n = k \ge 1$, define $\Phi(M) = \frac{1}{2} M$ and $l(Y) = 2Y$; for general $n, k \ge 1$, define the completely positive map $\Phi(M) = \frac{1}{2} M_{11} I_k$ (or $\frac{1}{2} \Tr(M) I_k$ when $n = 1$) with positive linear lifting $l(t I_k) = 2t I_n$ on $\Phi(\M_n) = \C I_k$. In all cases $\Phi \circ l = \id_{\Phi(\M_n)}$ and $Y = t I_k \in \mathcal{E}_k$ ($t \ge 1$) implies $l(Y) = 2t I_n \ge 2 I_n \in \mathcal{E}_n$. Yet for $M = 2 I_n$ and the operator concave function $f(x) = \sqrt{x}$, we have $\Phi(2 I_n) = I_k$ so $f(\Phi(2 I_n)) = I_k$, whereas $\Phi(f(2 I_n)) = \frac{1}{\sqrt{2}} I_k$, giving $\|f(\Phi(2 I_n))\| = \|I_k\| > \frac{1}{\sqrt{2}}\|I_k\| = \|\Phi(f(2 I_n))\|$ for every unitarily invariant norm (including $\|\cdot\|_\infty$). Structurally, requiring $l$ to preserve $\mathcal{E}$ allows $\Phi$ to be contractive, triggering the operator-Jensen inequality $f(\Phi(M)) \ge \Phi(f(M))$ for operator concave $f$ in the reverse direction.
 
-Structurally, requiring the lifting $l$ to preserve the expansive cone $\mathcal{E}_k$ allows $\Phi$ itself to be contractive ($\Phi(I) \le I$), which triggers the operator-Jensen inequality $f(\Phi(M)) \ge \Phi(f(M))$ in the opposite direction to \eqref{eq:q1-q2-ineq}. Conversely, even if one replaces the hypothesis by a contractive positive lifting $l(\mathcal{F}_k \cap \Phi(\M_n)) \subset \mathcal{F}_n$, for every $k > n \ge 1$ the map $\widehat{\Phi}_\varepsilon(X) = X \oplus \varepsilon X_{11} I_{k-n}$ from Remark~\ref{rem:q1-full}(i) admits the unique positive linear lifting $l_\varepsilon(X \oplus \varepsilon X_{11} I_{k-n}) = X$ satisfying $l_\varepsilon(\mathcal{F}_k \cap \widehat{\Phi}_\varepsilon(\M_n)) \subset \mathcal{F}_n$, and still violates \eqref{eq:q1-q2-ineq} for every unitarily invariant norm other than scalar multiples of $\|\cdot\|_\infty$. This explains why Bourin's Theorem~1.1 \eqref{eq:bourin-thm11} genuinely requires individual expansive congruences $Z_i^* Z_i \ge I_n$ rather than an abstract norm- or cone-expansivity hypothesis on $\Phi$.
+\medskip\noindent\textbf{Part (ii).} First suppose $n \ge 2$ and $k \ge 1$. Define the completely positive map $\Phi: \M_n \to \M_k$ by
+\[
+  \Phi(X) \;:=\; \frac{1}{2}(X_{11} + X_{22})\, I_k,
+\]
+whose image is $\Phi(\M_n) = \C I_k$. Define the positive linear lifting $l: \C I_k \to \M_n$ by $l(t I_k) := t I_n$. Then $\Phi(l(t I_k)) = \frac{1}{2}(t + t) I_k = t I_k$, and if $t I_k \in \mathcal{F}_k$ (so $0 \le t \le 1$), then $l(t I_k) = t I_n \in \mathcal{F}_n$; thus \eqref{eq:q2-contractive-lift} holds. Now take $M = 2 E_{11} \in \M_n^+$ and $f(x) = \sqrt{x}$. Then $\Phi(M) = I_k$ so $f(\Phi(M)) = I_k$, whereas $f(M) = \sqrt{2} E_{11}$ so $\Phi(f(M)) = \frac{1}{\sqrt{2}} I_k$, giving $\|f(\Phi(M))\| = \|I_k\| > \frac{1}{\sqrt{2}}\|I_k\| = \|\Phi(f(M))\|$ for every unitarily invariant norm on $\M_k$ (including $\|\cdot\|_\infty$).
+
+Next suppose $n = 1$ and $k \ge 1$. Every nonzero positive linear map $\Phi: \M_1 \to \M_k$ has the form $\Phi(t) = t B$ for some nonzero $B \in \M_k^+$, with unique lifting $l(t B) = t$. Condition \eqref{eq:q2-contractive-lift} holds if and only if $t B \le I_k \implies t \le 1$, i.e., $\|B\|_\infty \ge 1$. For $\|\cdot\|_\infty$, concavity and nonnegativity of $f$ give $f(c t) \le c f(t)$ for all $c \ge 1$ and $t \ge 0$, whence $\|f(\Phi(t))\|_\infty = f(t \|B\|_\infty) \le \|B\|_\infty f(t) = \|\Phi(f(t))\|_\infty$. For any unitarily invariant norm $\|\cdot\|$ not a scalar multiple of $\|\cdot\|_\infty$ ($k \ge 2$), choosing $B = \diag(1, \varepsilon, \dots, \varepsilon)$ ($\|B\|_\infty = 1$) reduces to Theorem~\ref{thm:q1} and refutes \eqref{eq:q1-q2-ineq}.
+
+\medskip\noindent\textbf{Part (iii).} If $k = n$ and $\Phi$ is surjective, then $l = \Phi^{-1}$ is a positive inverse satisfying $\Phi^{-1}(\mathcal{F}_n) \subset \mathcal{F}_n$, so Remark~\ref{rem:q1-full}(iii) yields \eqref{eq:q1-q2-ineq} for all unitarily invariant norms. If $n \ge 2k$, define the surjective completely positive map $\Phi: \M_n \to \M_k$ by averaging the first two disjoint $k \times k$ principal blocks of $X \in \M_n$: $\Phi(X) := \frac{1}{2}(X_{[1:k]} + X_{[k+1:2k]})$, with positive linear lifting $l(Y) := Y \oplus Y \oplus 0_{n-2k}$. Then $\Phi \circ l = \id_{\M_k}$ and $0 \le Y \le I_k \implies 0 \le l(Y) \le I_n$, so \eqref{eq:q2-contractive-lift} holds. Evaluating at $M = 2 I_k \oplus 0_{n-k} \in \M_n^+$ and $f(x) = \sqrt{x}$ gives $f(\Phi(M)) = I_k$ versus $\Phi(f(M)) = \frac{1}{\sqrt{2}} I_k$, refuting \eqref{eq:q1-q2-ineq} for every unitarily invariant norm on $\M_k$ (including $\|\cdot\|_\infty$). (For surjective maps in the narrow intermediate range $k < n < 2k$, the contractive-lifting question is not settled by this block-averaging construction.)
 \end{proof}
 
-\section{Formal Verification and Computational Certification}\label{sec:verify}
+\section{Computational and Formal Verification}\label{sec:verify}
 
-Although all five theorems above have complete, self-contained mathematical proofs, we have independently verified every algebraic identity, exact rational/integer witness, strictly positive definite perturbation, and universal $2 \times 2$ bound across four independent computational and formal verification layers in the public MIT-licensed repository:
+The analytic matrix inequalities in this paper (Theorems~\ref{thm:main1}(a), \ref{thm:equality}, \ref{thm:karcher}, \ref{thm:q1}, and~\ref{thm:q2}) are proved by hand above and corroborated by randomized numerical stress tests. In addition, every exact rational/integer witness, algebraic identity, strictly positive definite perturbation, and universal $2 \times 2$ algebraic bound in Theorems~\ref{thm:main1}(b, c), \ref{thm:k3-refutation}, \ref{thm:2x2-kfactor}, \ref{thm:q1}, and~\ref{thm:q2} is independently certified across four verification layers in the public MIT-licensed repository:
 \begin{center}
   \url{https://github.com/lluiseriksson/bourin-subadditivity-product-inequalities}
 \end{center}
-Table~\ref{tab:verify} summarizes the four layers and their exact scope.
+Table~\ref{tab:verify} summarizes the scope and role of each layer.
 
 \begin{table}[htbp]
 \centering
 \small
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}>{\raggedright\arraybackslash}p{0.46\textwidth}@{}}
 \toprule
-\textbf{Verification Layer} & \textbf{Artifact / Tool} & \textbf{Certified Scope and Checks} \\
+\textbf{Verification Layer} & \textbf{Artifact / Tool} & \textbf{Certified Scope} \\
 \midrule
-Layer~1: Zero-float exact-$\Q$ and 80-digit FLINT-Arb & \texttt{verify/verify\_zero\_}\allowbreak\texttt{float.py} (\texttt{AST\_CHECK=(0,0,0)}) & Exact \texttt{fractions.Fraction} matrix algebra and 80-digit \texttt{flint.arb} interval enclosures certifying: (i)~Theorem~\ref{thm:main1}(a) chain on rational $2 \times 2$ commuting pairs ($U = \frac{1}{5}\bigl(\begin{smallmatrix}3&-4\\4&3\end{smallmatrix}\bigr)$) and power case $p=1/2, q=1$ at $r \in \{\frac{1}{2}, 1, \frac{3}{2}, 2\}$; (ii)~Theorem~\ref{thm:main1}(b) subcritical violations at $(k, r, \varepsilon) \in \{(2, \frac{1}{4}, 10^{-2}),\allowbreak (2, \frac{2}{5}, 10^{-2}),\allowbreak (2, \frac{9}{20}, 10^{-4}),\allowbreak (3, \frac{1}{5}, 10^{-2}),\allowbreak (3, \frac{1}{4}, 10^{-2}),\allowbreak (3, \frac{3}{10}, 10^{-5})\}$ and $\det / \lambda_2$ failure at $\varepsilon = 1$; (iii)~Theorem~\ref{thm:main1}(c) witness \eqref{eq:noncomm-witness} and PD perturbation $\varepsilon = 1/100$; (iv)~Theorem~\ref{thm:k3-refutation} family \eqref{eq:k3-family} for $m_0 \in \{2,3,5,10\}$, PD witness $\varepsilon = 1/1000$ ($k=3, 9$), $k=9$ trace certificate $500^2 > 61^3$, and Schatten-$p$ refutations at $p \in \{2, \frac{3}{2}, \frac{6}{5}, \frac{21}{20}\}$; (v)~Theorems~\ref{thm:q1} and~\ref{thm:q2} for $k \in \{2,3,5,10\}$. \\
+Layer~1: Zero-float exact-$\Q$ and 80-digit FLINT-Arb & \texttt{verify/verify\_zero\_}\allowbreak\texttt{float.py} (Python AST check: 0 float literals, 0 \texttt{float()} calls, 0 floating-point imports) & Exact \texttt{fractions.Fraction} matrix algebra and 80-digit \texttt{flint.arb} interval enclosures certifying: (i)~Theorem~\ref{thm:main1}(a) chain on rational $2 \times 2$ commuting pairs ($U = \frac{1}{5}\bigl(\begin{smallmatrix}3&-4\\4&3\end{smallmatrix}\bigr)$) and power case $p=1/2, q=1$ at $r \in \{\frac{1}{2}, 1, \frac{3}{2}, 2\}$; (ii)~Theorem~\ref{thm:main1}(b) subcritical violations at $(k, r, \varepsilon) \in \{(2, \frac{1}{4}, 10^{-2}),\allowbreak (2, \frac{2}{5}, 10^{-2}),\allowbreak (2, \frac{9}{20}, 10^{-4}),\allowbreak (3, \frac{1}{5}, 10^{-2}),\allowbreak (3, \frac{1}{4}, 10^{-2}),\allowbreak (3, \frac{3}{10}, 10^{-5})\}$ and $\det / \lambda_2$ failure at $\varepsilon = 1$; (iii)~Theorem~\ref{thm:main1}(c) witness \eqref{eq:noncomm-witness} and PD perturbation $\varepsilon = 1/100$; (iv)~Theorem~\ref{thm:k3-refutation} family \eqref{eq:k3-family} for $m_0 \in \{2,3,5,10\}$, PD witness $\varepsilon = 1/1000$ ($k=3, 9$), $k=9$ trace certificate $500^2 > 61^3$, and Schatten-$p$ refutations at $p \in \{2, \frac{3}{2}, \frac{6}{5}, \frac{21}{20}\}$; (v)~Theorems~\ref{thm:q1} and~\ref{thm:q2} witnesses for $k \in \{2,3,5,10\}$. \\
 \addlinespace[4pt]
-Layer~2: 80-digit high-precision check & \texttt{verify/hp\_check.py} (\texttt{mpmath}, 80~dps) & Independent 80-digit verification (\texttt{HP\_ALL\_PASS}) of all eigenvalues, singular values, $r$-subcritical limits (up to $r = 0.49$ at $\varepsilon = 10^{-22}$ and $r = 0.33$ at $k = 3, \varepsilon = 10^{-22}$), $k = 3$ Schatten-$p$ asymptotics, and $k = 9$ trace-norm margins. \\
+Layer~2: 80-digit high-precision check & \texttt{verify/hp\_check.py} (\texttt{mpmath}, 80~dps) & Independent 80-digit verification of all eigenvalues, singular values, $r$-subcritical limits (up to $r = 0.49$ at $\varepsilon = 10^{-22}$ and $r = 0.33$ at $k = 3, \varepsilon = 10^{-22}$), $k = 3$ Schatten-$p$ asymptotics, and $k = 9$ trace-norm margins. \\
 \addlinespace[4pt]
-Layer~3: Adversarial test suite & \texttt{verify/test\_suite.py} (\texttt{pytest -W error}) & 9 deterministic unit and adversarial negative-control tests covering: exact AST zero-float audit, all 5 theorems, randomized complex $n \times n$ ($n \in \{2,3,4,5\}, m \in \{2,3,4\}$) positive stress tests of Theorem~\ref{thm:main1}(a), randomized $n \times n$ trace-norm stress tests at $k = 3$, randomized $2 \times 2$ $k$-factor power stress tests ($k \in \{3,4,5\}$), and negative controls verifying violation persistence under perturbations. \\
+Layer~3: Unit and stress test suite & \texttt{verify/test\_suite.py} (\texttt{pytest -W error}) & Deterministic unit tests, adversarial negative controls, randomized complex $n \times n$ ($n \in \{2,\dots,6\}, m \in \{2,3,4\}$) checks of Theorem~\ref{thm:main1}(a) and commutator identity \eqref{eq:commutator-trace-id}, randomized $n \times n$ trace-norm checks at $k = 3$, randomized $2 \times 2$ $k$-factor power checks ($k \in \{3,4,5\}$), and checks of Theorem~\ref{thm:q2} contractive-lifting witnesses. \\
 \addlinespace[4pt]
-Layer~4: Formal proofs in Lean~4.36.0 & \texttt{lean/BourinQuestions.}\allowbreak\texttt{lean}, \texttt{lean/AuditAxioms.lean} & 18 machine-checked theorems in \texttt{Init}-only Lean~4.36.0 (\texttt{-DwarningAsError=true}, zero \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, all axioms strictly within $\{\texttt{propext}, \texttt{Quot.sound}\}$, zero \texttt{Classical.choice}), formalizing universal $2 \times 2$ PSD trace superadditivity, quadratic majorization, correlation-matrix master bounds, the universal $m_0 \ge 2$ scaled-rotation identity and strict operator-norm violation for all $m_0 \in \Z$, the exact $k=9$ trace-norm certificate, entrywise multiplication monotonicity, and the universal dimension-$k$ Bourin Q1 and Q2 refutations. \\
+Layer~4: Algebraic formalization in Lean~4.36.0 & \texttt{lean/BourinQuestions.}\allowbreak\texttt{lean}, \texttt{lean/AuditAxioms.lean} & 18 machine-checked theorems in \texttt{Init}-only Lean~4.36.0 (\texttt{-DwarningAsError=true}, zero \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$, zero \texttt{Classical.choice}), formalizing the exact integer/polynomial identities and universal $2 \times 2$ algebraic bounds (PSD trace superadditivity, quadratic majorization, correlation bounds, the $m_0 \ge 2$ scaled-rotation identity and strict operator-norm violation for all $m_0 \in \Z$, the $k=9$ trace certificate, entrywise multiplication monotonicity, and the Q1/Q2 dimension-$k$ certificates). Analytic theorems requiring functional calculus are verified by hand proof and numerical stress tests rather than in Lean. \\
 \bottomrule
 \end{tabular}
 \caption{Four-layer computational and formal verification architecture accompanying this paper.}
@@ -702,6 +742,11 @@ T.~Ando and X.~Zhan,
 \emph{Norm inequalities related to operator monotone functions},
 Math.\ Ann.\ \textbf{315} (1999), pages 771 to 780.
 
+\bibitem{Audenaert2015}
+K.~M.~R.~Audenaert,
+\emph{A norm inequality for pairs of commuting positive semidefinite matrices},
+Electron.\ J.\ Linear Algebra \textbf{30} (2015), pages 80 to 84 (arXiv:1411.6234).
+
 \bibitem{AudenaertKittaneh2017}
 K.~M.~R.~Audenaert and F.~Kittaneh,
 \emph{Problems and conjectures in matrix and operator inequalities},
@@ -712,10 +757,10 @@ R.~Bhatia,
 \emph{Matrix Analysis},
 Graduate Texts in Mathematics, vol.~169, Springer, New York, 1997.
 
-\bibitem{BhatiaKarandikar2012}
-R.~Bhatia and R.~L.~Karandikar,
-\emph{Monotonicity of the matrix geometric mean},
-Math.\ Ann.\ \textbf{353} (2012), pages 1453 to 1467.
+\bibitem{BhatiaGrover2012}
+R.~Bhatia and P.~Grover,
+\emph{Norm inequalities related to the matrix geometric mean},
+Linear Algebra Appl.\ \textbf{437}(2) (2012), pages 726 to 733.
 
 \bibitem{Bourin2009}
 J.-C.~Bourin,
@@ -727,7 +772,7 @@ J.-C.~Bourin,
 \emph{Matrix versions of some classical inequalities},
 Proc.\ Amer.\ Math.\ Soc.\ \textbf{138}(2) (2010), pages 495 to 504 (arXiv:0906.1447).
 
-\bibitem{BourinLee2008}
+\bibitem{BourinLee2010}
 J.-C.~Bourin and E.-Y.~Lee,
 \emph{Concave functions of positive operators, sums, and congruences},
 J.\ Operator Theory \textbf{63}(1) (2010), pages 151 to 157 (arXiv:0805.1953).
@@ -736,6 +781,21 @@ J.\ Operator Theory \textbf{63}(1) (2010), pages 151 to 157 (arXiv:0805.1953).
 J.-C.~Bourin and M.~Uchiyama,
 \emph{A matrix subadditivity inequality for $f(A+B)$ and $f(A)+f(B)$},
 Linear Algebra Appl.\ \textbf{423} (2007), pages 512 to 518.
+
+\bibitem{HayajnehHayajnehKittaneh2023}
+M.~Hayajneh, S.~Hayajneh, and F.~Kittaneh,
+\emph{A unitarily invariant norm inequality for positive semidefinite matrices and a question of Bourin},
+Results Math.\ \textbf{78} (2023), art.~197.
+
+\bibitem{HayajnehKittaneh2013a}
+S.~Hayajneh and F.~Kittaneh,
+\emph{Trace inequalities and a question of Bourin},
+Bull.\ Aust.\ Math.\ Soc.\ \textbf{88}(3) (2013), pages 384 to 389.
+
+\bibitem{HayajnehKittaneh2013b}
+S.~Hayajneh and F.~Kittaneh,
+\emph{Lieb-Thirring trace inequalities and a question of Bourin},
+J.\ Math.\ Phys.\ \textbf{54}(3) (2013), 033504.
 
 \bibitem{Kadison1951}
 R.~V.~Kadison,
@@ -752,12 +812,10 @@ F.~Kubo and T.~Ando,
 \emph{Means of positive linear operators},
 Math.\ Ann.\ \textbf{246} (1980), pages 205 to 224.
 
-\bibitem{LawsonLim2013}
-J.~Lawson and Y.~Lim,
-\emph{Weighted means and Karcher equations of positive operators},
-Proc.\ Natl.\ Acad.\ Sci.\ USA \textbf{110}(39) (2013), pages 15626 to 15632; see also
-\emph{Karcher means and Karcher equations of positive definite operators},
-Trans.\ Amer.\ Math.\ Soc.\ Ser.\ B \textbf{1} (2014), pages 1 to 22.
+\bibitem{LawsonLim2011}
+J.~D.~Lawson and Y.~Lim,
+\emph{Monotonic properties of the least squares mean},
+Math.\ Ann.\ \textbf{351}(2) (2011), pages 267 to 279.
 
 \bibitem{LimPalfia2012}
 Y.~Lim and M.~P\'alfia,
@@ -773,6 +831,11 @@ Rep.\ Math.\ Phys.\ \textbf{8}(2) (1975), pages 159 to 170.
 S.~Yu.~Rotfel'd,
 \emph{The singular numbers of the sum of completely continuous operators},
 Topics in Mathematical Physics \textbf{3} (1969), pages 73 to 78.
+
+\bibitem{SutterBertaTomamichel2017}
+D.~Sutter, M.~Berta, and M.~Tomamichel,
+\emph{Multivariate trace inequalities},
+Comm.\ Math.\ Phys.\ \textbf{352}(1) (2017), pages 37 to 58.
 
 \bibitem{TianXu2026}
 J.~Tian and B.~Xu,

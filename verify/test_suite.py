@@ -168,3 +168,51 @@ def test_theorem4_and_5_bourin_q1_q2():
     # Q2 negative control: Phi(M) = 0.5 M, l(Y) = 2 Y
     M2 = 2.0 * np.eye(2)
     assert np.linalg.norm(mat_sqrt_psd(0.5 * M2), 2) > np.linalg.norm(0.5 * mat_sqrt_psd(M2), 2)
+
+
+def test_theorem41_commutator_trace_identity():
+    """Verify exact commutator trace identity Tr(S^{1/2} T S^{1/2}) - Tr((S # T)^2) = 1/2 ||[S, W^{1/2}]||_2^2."""
+    rng = np.random.default_rng(77)
+    for n in [2, 3, 4, 5]:
+        for _ in range(15):
+            G1 = rng.normal(size=(n, n)) + 1j * rng.normal(size=(n, n))
+            G2 = rng.normal(size=(n, n)) + 1j * rng.normal(size=(n, n))
+            S = G1.conj().T @ G1 + 0.5 * np.eye(n)
+            T = G2.conj().T @ G2 + 0.5 * np.eye(n)
+            S_half = mat_sqrt_psd(S)
+            S_mhalf = np.linalg.inv(S_half)
+            W = S_mhalf @ T @ S_mhalf
+            W = 0.5 * (W + W.conj().T)
+            Q = mat_sqrt_psd(W)
+            G = S_half @ Q @ S_half
+            lhs = np.real(np.trace(S_half @ T @ S_half) - np.trace(G @ G))
+            comm = S @ Q - Q @ S
+            rhs = 0.5 * float(np.linalg.norm(comm, "fro") ** 2)
+            assert lhs == pytest.approx(rhs, rel=1e-10, abs=1e-10)
+            assert lhs > 0.0
+
+
+def test_theorem63_contractive_lifting_witnesses():
+    """Verify Theorem 6.3(ii)-(iii): contractive positive liftings fail even in operator norm."""
+    # General n >= 2, k >= 1: Phi(X) = 1/2 (X_11 + X_22) I_k, l(t I_k) = t I_n
+    for n, k in [(2, 1), (2, 2), (3, 2), (3, 4)]:
+        M = np.zeros((n, n))
+        M[0, 0] = 2.0
+        PhiM = 0.5 * (M[0, 0] + M[1, 1]) * np.eye(k)
+        fM = mat_sqrt_psd(M)
+        Phi_fM = 0.5 * (fM[0, 0] + fM[1, 1]) * np.eye(k)
+        assert np.linalg.norm(mat_sqrt_psd(PhiM), 2) == pytest.approx(1.0)
+        assert np.linalg.norm(Phi_fM, 2) == pytest.approx(np.sqrt(0.5))
+        assert np.linalg.norm(mat_sqrt_psd(PhiM), 2) > np.linalg.norm(Phi_fM, 2)
+
+    # Surjective n >= 2k: Phi(X) = 1/2 (X_{[1:k]} + X_{[k+1:2k]}), l(Y) = Y oplus Y oplus 0
+    for k in [1, 2, 3]:
+        n = 2 * k + 1
+        M = np.zeros((n, n))
+        M[:k, :k] = 2.0 * np.eye(k)
+        PhiM = 0.5 * (M[:k, :k] + M[k : 2 * k, k : 2 * k])
+        fM = mat_sqrt_psd(M)
+        Phi_fM = 0.5 * (fM[:k, :k] + fM[k : 2 * k, k : 2 * k])
+        assert np.linalg.norm(mat_sqrt_psd(PhiM), 2) == pytest.approx(1.0)
+        assert np.linalg.norm(Phi_fM, 2) == pytest.approx(np.sqrt(0.5))
+        assert np.linalg.norm(mat_sqrt_psd(PhiM), 2) > np.linalg.norm(Phi_fM, 2)
