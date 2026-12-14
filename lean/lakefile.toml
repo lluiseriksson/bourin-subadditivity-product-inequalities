@@ -1,0 +1,11 @@
+name = "bourin_questions"
+version = "0.1.0"
+defaultTargets = ["BourinQuestions", "AuditAxioms"]
+
+[[lean_lib]]
+name = "BourinQuestions"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "AuditAxioms"
+moreLeanArgs = ["-DwarningAsError=true"]

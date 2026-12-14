@@ -1,0 +1,20 @@
+import BourinQuestions
+
+#print axioms BourinQuestions.thm_psd_trace_product_nonneg
+#print axioms BourinQuestions.thm_bourin_q3_2x2_trace_all
+#print axioms BourinQuestions.thm_2x2_disc_monotone
+#print axioms BourinQuestions.thm_2x2_correlation_master
+#print axioms BourinQuestions.thm_det_failure_witness
+#print axioms BourinQuestions.thm_r_subcritical_identities
+#print axioms BourinQuestions.thm_noncomm_witness_psd_projections
+#print axioms BourinQuestions.thm_noncomm_witness_strict_majorization
+#print axioms BourinQuestions.thm_noncomm_eps_family_scalar_product
+#print axioms BourinQuestions.thm_k3_family_commutes
+#print axioms BourinQuestions.thm_k3_family_psd
+#print axioms BourinQuestions.thm_k3_family_product_rotation
+#print axioms BourinQuestions.thm_k3_family_strict_op_violation
+#print axioms BourinQuestions.thm_k9_trace_norm_violation
+#print axioms BourinQuestions.thm_k3_frobenius_limit_violation
+#print axioms BourinQuestions.thm_entrywise_nonneg_mul_monotone
+#print axioms BourinQuestions.thm_bourin_q1_universal_refutation
+#print axioms BourinQuestions.thm_bourin_q2_refutation
